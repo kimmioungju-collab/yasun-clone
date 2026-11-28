@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:22:46.084935+09:00",
+ "updated": "2026-11-29T05:23:21.601754+09:00",
  "quotes": {
   "k200": {
    "price": 758.51,
@@ -371,7 +371,7 @@
   },
   "nikkei": {
    "price": 58711.11,
-   "prev": 57499.16,
+   "prev": 57499.2,
    "spark": [
     58158.5195,
     58172.0391,
@@ -738,95 +738,95 @@
    ]
   },
   "btc": {
-   "price": 59234.26,
+   "price": 59241.21,
    "prev": 59866.066,
    "spark": [
-    59544.6484,
-    59484.1094,
-    59532.2812,
-    59575.4102,
-    59560.6289,
-    59499.6211,
-    59484.6289,
-    59484.6719,
-    59507.2812,
-    59526.2383,
-    59460.0,
-    59362.4805,
-    59376.2891,
-    59345.1211,
-    59295.3594,
-    59273.3516,
-    59264.8984,
-    59188.5312,
-    59183.4219,
-    59080.9688,
-    59172.4805,
-    59193.5117,
-    59113.5586,
-    59150.4609,
-    59207.1914,
-    59189.2383,
-    59197.1914,
-    59197.8906,
-    59083.5391,
-    59163.1094,
-    59114.5391,
-    59178.9414,
-    59164.1016,
-    59177.6797,
-    59249.75,
-    59241.2812,
-    59241.1602,
-    59295.4688,
-    59244.8594,
-    59234.2617
+    59571.6211,
+    59547.9688,
+    59459.9883,
+    59441.5586,
+    59457.1914,
+    59435.9297,
+    59397.1797,
+    59311.3594,
+    59353.1914,
+    59346.3789,
+    59350.9609,
+    59337.5586,
+    59374.3594,
+    59376.4297,
+    59377.3281,
+    59343.7617,
+    59404.9609,
+    59435.5,
+    59415.8008,
+    59429.4492,
+    59419.7695,
+    59428.3086,
+    59424.5312,
+    59220.3711,
+    59255.8281,
+    59233.0586,
+    59302.9297,
+    59268.4492,
+    59274.3203,
+    59271.9414,
+    59273.9805,
+    59299.4492,
+    59291.8516,
+    59292.9297,
+    59310.4219,
+    59277.8984,
+    59275.0312,
+    59269.8984,
+    59234.5586,
+    59241.2109
    ]
   },
   "eth": {
-   "price": 1650.11,
+   "price": 1644.24,
    "prev": 1661.0398,
    "spark": [
-    1649.14,
-    1647.99,
-    1649.27,
-    1650.24,
-    1650.22,
-    1648.35,
-    1648.3,
-    1648.92,
-    1649.58,
-    1651.77,
-    1650.4301,
-    1649.4,
-    1650.8101,
-    1650.38,
-    1650.99,
-    1651.52,
-    1651.15,
-    1647.41,
-    1647.71,
-    1642.92,
-    1644.4,
-    1645.3101,
-    1642.99,
-    1644.67,
-    1646.12,
+    1652.8,
+    1652.95,
+    1650.26,
+    1649.13,
+    1648.9301,
+    1648.04,
+    1647.49,
+    1642.87,
+    1644.6899,
+    1643.74,
+    1643.97,
+    1642.8,
+    1643.3101,
+    1644.73,
+    1644.25,
+    1644.22,
     1645.77,
-    1646.1899,
-    1646.0,
-    1642.83,
+    1646.77,
+    1647.13,
+    1647.33,
+    1647.22,
+    1647.29,
+    1647.76,
+    1643.85,
+    1644.03,
+    1642.8,
+    1645.1801,
+    1643.91,
+    1643.14,
+    1644.11,
+    1644.1801,
+    1645.4399,
     1645.25,
-    1644.5,
-    1646.58,
-    1646.1801,
-    1647.0699,
-    1648.8199,
-    1649.5601,
-    1649.37,
-    1651.72,
-    1650.1,
-    1650.11
+    1645.6,
+    1645.64,
+    1645.27,
+    1645.45,
+    1645.35,
+    1644.0,
+    1644.24
    ]
   },
   "eurkrw": {
@@ -1060,7 +1060,7 @@
    ]
   },
   "dxy": {
-   "price": 104.014,
+   "price": 104.035,
    "prev": 104.014,
    "spark": [
     103.9,
@@ -1108,10 +1108,10 @@
  },
  "news": [
   {
-   "title": "4,900선 탈환 코스피, 오를 일만 남았다는데… 이유는?",
-   "source": "네이버페이 머니스토리",
-   "time": "2026-11-28T10:13:49+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vazQ4V2tCNTVZYUlESHk3UXVUOVo1Nmk4a1QxZ2liRU4tdVcxTEZNeDhPX19IX3R2T0tldUtPYTZtc25kcXRlRlBLYkIwR2tsbmQwVVIwU2k?oc=5"
+   "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+   "source": "매일경제",
+   "time": "2026-11-28T17:39:46+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtelVnUmZPU2NJYTBWbkVuR182ZDRyb0VvM2Y5OFlGYk83Qk12ZkhpbFpUZWg4NV9XS3BjdmVXcXlJdE80ZEhFU0tYV2huSGN6aEE?oc=5"
   },
   {
    "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
@@ -1126,30 +1126,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4YVdTMkRhMHlyd0N3YWFTNFVsUDBpY28wVFZJUWtaLVFyVDAxVXFkVVlSVXc0UDQ0UzdVS1JCZHZLbTFqUERSNDhmdmx3OHVRcE1LYWVCc0x1SS14SWJiUTcxWEttOW9pc0J3Qm1oSQ?oc=5"
   },
   {
-   "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이",
-   "source": "머니투데이",
-   "time": "2026-11-28T17:09:05+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5"
-  },
-  {
-   "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
-   "source": "연합인포맥스",
-   "time": "2026-11-28T13:56:48+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5"
-  },
-  {
-   "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-   "source": "매일경제 마켓",
-   "time": "2026-11-28T17:39:46+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5"
-  },
-  {
-   "title": "'폭락장'에 촛불든 투자자들…\"증시 정상화 대책 마련해야\"",
-   "source": "연합뉴스 한민족센터",
-   "time": "2026-11-28T19:46:44+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BT1VKdC1pSHk2U05jMi1xYU1ySVBrb0hENE5raDJxOEVRNW9YYW1SMmVoOFplWmFZcGZweHJXNXk2SzNyUjFqWk41cDRQU2V4NGpPQ2RUdzF2Q3NpZGF1Um1oRWliMG5yc2hkbzdsUXN6Nmcw?oc=5"
-  },
-  {
    "title": "곤두박질 코스피에 “현실감 없어요” 막막…개미 자금 80조 ‘매물벽’ 갇혀",
    "source": "한겨레",
    "time": "2026-11-26T09:18:00+09:00",
@@ -1162,34 +1138,58 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aelVlR3AtaWZaNE44NjhOOVdVY2FXelJoUnZsUVdzS0tQQzhwU0ItWlVTUHVuems5UHRMaFptMGNBUUROMl9CMUtoTl9lTVBrcEdXSC1mX3lSYVZiVW05WXJWd1VHT0tVbTNNOVRjMThHNWpS0gF0QVVfeXFMTThaZzBOV29BUGkyU25aRTdUNnpjWXR2bUhfVVJ3dmR2ZHFxTlpQOExQM2NDRm80STlXaTZKRlE4bmR6cFBMR2lnQVBqTXFIRTlBQTktZW41ZFBqUWhvd2hVeHVZcktQdnJ4cmZ1Mk9xMF9WU3Y?oc=5"
   },
   {
-   "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
-   "source": "조선일보",
-   "time": "2026-11-28T10:06:42+09:00",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5"
-  },
-  {
    "title": "18년 만에 ‘증안펀드’ 가동하나···4700선 갇힌 코스피에 고민 깊어진 정부",
    "source": "경향신문",
    "time": "2026-11-27T12:48:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aYXFJWS1tTWhHc3dPWWFtX2RNMmJyUkNMS1JWaTJIbmJvS1dpTzlSbFF0cEtCMGNzMEh3ZWVBd1E1a0xSTUxNR0h5VV9SQWZfUTFyc2p0ckkwUdIBX0FVX3lxTFBvR29RQ1c2ZGhvdWxlSE9SRFVLcXY2R3dZYXhLdG1WTXI2YnpGcC1KaWl4ZHZhOW5KSzdESGFyb0VIRTU1bGZxb0hmZmU2eUVhZzZFMlF4LVlCUG9FZ1JB?oc=5"
   },
   {
-   "title": "“코스피, 3500이 적정”…버핏지수로는 지금도 ‘심각한 고평가’",
-   "source": "중앙일보",
-   "time": "2026-11-25T17:12:51+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4dnV0MTZZNEstbHVHRVI4ZFBIOXpLUmthZUdCekRhYllxZWRmNFpOaU50Q09sNEs0NURLcWV0MEhtaEVnNnNwTkxHR2JTbDlVN2FqbndB?oc=5"
+   "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
+   "source": "연합인포맥스",
+   "time": "2026-11-28T13:56:48+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5"
   },
   {
-   "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3% 올라",
-   "source": "JTBC",
-   "time": "2026-11-28T07:44:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xYW9mcWlsZ085bm15STZVUzU2b0JGaThZcXFXazBtcUZFWmRyUlBjWWJWUU04Zi1iNm5zeHBZTTlGcko5UVdrU2FMamUtcXU2VUJoUg?oc=5"
+   "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이",
+   "source": "머니투데이",
+   "time": "2026-11-28T17:09:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5"
   },
   {
-   "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3%↑(종합)",
-   "source": "연합뉴스",
-   "time": "2026-11-28T03:59:19+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZG1nMXE3bzNwbDBXVjNUUXowZ1hsSTRpeHdaaDk2eVpwSU9sT0JRS0R2VE9GcXB6aDJ5d0dtdEJ1MkV0ZzJsWjFLRmlsSGVPbFZiOEFCeHhFLXPSAWBBVV95cUxPZ2FyY2RlY2pORXd3OWl3V3BHQi04QVFOcXJTOWdPZWNrUG8tLV82TmJXMFZCb0RlRjB2cnZZUnpRb0VNNVVPSnROa3otTDJxZXNoaEQ4RHYyVHVjZTlNbEY?oc=5"
+   "title": "스트래티지 퐁 레 CEO “10년 뒤 비트코인은 달러만큼 중요해진다”, 85만 개 쥔 회사의 초장기 베팅",
+   "source": "네이버 프리미엄콘텐츠",
+   "time": "2026-11-28T15:38:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXRCSndVUlpseXg5UE5tN1V6STAzV21zYXRzdC1TbnV5dUtZVV9uTjgyWEpSNU5UcWFpaHNMd1lCNDBsUk1HQmdvSG9MSG5VZHZ1MlBqOXdWQWI1c0VJQVItYjBHenBPQ3AyUVpzeWtkZHpROW5pZFlyc1BZVFdTMGNxNDkxRmZSS01pSQ?oc=5"
+  },
+  {
+   "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
+   "source": "조선일보",
+   "time": "2026-11-28T10:06:42+09:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5"
+  },
+  {
+   "title": "지난주 미국 증시 급락, 과거 약세장과 무엇이 달랐나?",
+   "source": "Investing.com 한국어",
+   "time": "2026-11-28T22:13:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fTHhsYUZuZFdvWm13MmV2YmZ5X3c0bnVrMzlvb0d0SVBkWEF0dDRPUnFwUTMwZ2NmWnV5bXF0SGpFVzJhYXZxdXhjRGtBRlNMTGtXMGxLMHFuWm45S0s1TmZiZl9HR1l2SF9SeW5rdHA?oc=5"
+  },
+  {
+   "title": "‘반토막 코스피’에 촛불든 투자자들… “증시 정상화 대책 마련해야”",
+   "source": "세계일보",
+   "time": "2026-11-28T20:28:22+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56bVpYdk1HcEVoeHVaaElaamFOVlZ3S19QNU9aZnFhOUYwVFFPSWtiSHpoaHpZS256ZDFRdHV6RmpSX0pXNEZzRXFlcFBqLXdEM0xJRVF0Ymw?oc=5"
+  },
+  {
+   "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+   "source": "이데일리",
+   "time": "2026-11-28T23:11:16+09:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzVlMlBaUGl2THBEYmJNb0NSUWRjYmRlZklnaUMzOFlaLTVvRXlwUnhWbHBOWnhTNmc1NmROR0piYks0OEFjaHM3d1QtYnhTSGVwRFV3Y2lKNmF0eGZJNTM0a1p2ekpuVW9JbTgyUkFWRktJTHFaQWhpcUpOblJESA?oc=5"
+  },
+  {
+   "title": "코스피·코스닥 동반 급등…외국인 순매수",
+   "source": "KBS 뉴스",
+   "time": "2026-11-27T17:01:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYllXV2ZfNUJoNjFGS0JtNkc3dVlKSzRsb00ycl8zaGR5dHFWVzVMSXJlZExQZFRKeDdIVlZUcUxSRVY0UzY1OWF3SUFmWldXb1FkSWpRZkY5VmM?oc=5"
   }
  ]
 }
