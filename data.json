@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:45:10.100353+09:00",
+ "updated": "2026-12-06T04:32:08.270612+09:00",
  "quotes": {
   "k200": {
    "price": 812.65,
@@ -738,95 +738,95 @@
    ]
   },
   "btc": {
-   "price": 43754.51,
+   "price": 43407.72,
    "prev": 45419.41,
    "spark": [
-    44933.0898,
-    45133.8516,
-    45157.1992,
-    45117.7695,
-    45151.7383,
-    45123.8594,
-    45023.1484,
-    45044.25,
-    44969.9219,
-    44726.6719,
-    44442.5508,
-    44514.4688,
-    44397.5117,
-    44447.9414,
-    44471.0195,
-    44472.1797,
-    44417.5508,
-    44298.25,
-    44664.25,
-    44691.0586,
-    44698.3906,
-    44635.4492,
-    44550.3398,
-    43611.0,
-    42508.5117,
-    44694.5,
-    44333.1992,
-    43754.0,
-    43599.7305,
-    44050.5391,
-    43642.4883,
-    43707.7109,
-    44036.8789,
-    43872.0508,
-    43810.5391,
-    43899.6289,
-    44145.8281,
-    43902.0391,
-    43757.0586,
-    43754.5117
+    42506.3398,
+    42370.0117,
+    42318.3086,
+    42645.8086,
+    42757.7812,
+    42842.6602,
+    42861.1289,
+    43300.5,
+    43219.5,
+    43075.2891,
+    43030.6094,
+    43295.2891,
+    44601.8398,
+    44329.8008,
+    44164.3906,
+    44390.6602,
+    44684.0703,
+    44557.8789,
+    44454.6406,
+    44341.2109,
+    44181.6016,
+    44293.3516,
+    44263.0,
+    43911.6797,
+    43942.0508,
+    43970.7109,
+    43509.3086,
+    43387.1914,
+    43373.7383,
+    43502.0781,
+    43549.9609,
+    43520.3398,
+    43389.1602,
+    43331.3906,
+    43347.8008,
+    43128.9883,
+    43062.8008,
+    43173.3711,
+    43247.2305,
+    43407.7188
    ]
   },
   "eth": {
-   "price": 1398.02,
+   "price": 1319.73,
    "prev": 1413.0953,
    "spark": [
-    1405.79,
-    1409.8101,
-    1410.26,
-    1408.5699,
-    1409.59,
-    1407.23,
-    1406.23,
-    1407.22,
-    1404.88,
-    1393.75,
-    1389.53,
-    1391.3199,
-    1388.0,
-    1390.1801,
-    1392.03,
-    1391.65,
-    1391.55,
-    1389.2,
-    1399.0601,
-    1404.79,
-    1408.03,
-    1409.9301,
-    1407.75,
-    1391.34,
-    1378.24,
-    1414.5601,
-    1405.9301,
-    1388.9399,
-    1392.01,
-    1397.3,
-    1391.34,
-    1394.14,
-    1401.54,
-    1401.26,
-    1396.77,
-    1400.37,
-    1404.89,
-    1400.92,
-    1397.24,
-    1398.02
+    1291.13,
+    1285.38,
+    1278.3101,
+    1282.86,
+    1292.9399,
+    1297.59,
+    1296.01,
+    1311.84,
+    1313.65,
+    1312.12,
+    1308.33,
+    1311.74,
+    1349.2,
+    1354.8101,
+    1354.04,
+    1361.1,
+    1365.6801,
+    1367.16,
+    1357.1,
+    1355.77,
+    1351.84,
+    1350.54,
+    1345.5601,
+    1336.0699,
+    1338.27,
+    1334.72,
+    1325.48,
+    1323.83,
+    1321.97,
+    1324.62,
+    1327.12,
+    1328.78,
+    1324.6899,
+    1325.45,
+    1326.03,
+    1317.77,
+    1309.61,
+    1313.33,
+    1315.73,
+    1319.73
    ]
   },
   "eurkrw": {
@@ -1108,22 +1108,16 @@
  },
  "news": [
   {
-   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+   "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+   "source": "연합뉴스",
+   "time": "2026-12-06T03:46:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5"
+  },
+  {
+   "title": "비트코인 5만달러 붕괴…머스크 \"지금은 안전\" 공포 부채질",
    "source": "머니투데이",
-   "time": "2026-12-05T17:56:31+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5"
-  },
-  {
-   "title": "[이용웅 칼럼] 디지털 금의 추락인가, 신뢰의 붕괴인가…비트코인의 정치경제학",
-   "source": "https://www.moneystorm.kr/",
-   "time": "2026-12-05T13:53:54+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92NTZSUGt0TWpoTFBNbHBHcGJHeUlWTDcyTWR3LU9VMzE2ZWZMdE9aYTJXYk96TldIWFM4RllIUkxXMjFRNjBYUGpobjV2dFVLSjF3N0FQeEpNQXF4SDJsaDUwdDlnT0U2YVE?oc=5"
-  },
-  {
-   "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
-   "source": "YTN",
-   "time": "2026-12-05T10:16:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSXRiYjQ3eXZYWkVKOGI4RWt5bkN2VjNBS3pkQnJ4NnVqdHZ1ekQxbmo4TWlIRGRFTkR6ZkN5eklBd0swc0NkeGxoZ3A2WDVWNXd2MGhBOW9WVE1wS1RpQWp2dERvS1RSbnlUZEg4bw?oc=5"
+   "time": "2026-12-06T02:25:23+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LVk03UkVYdmFsSGZ1RDhJNjNKWmlON1M1SGRjQ0pneFg0alE0cDhXSE9MVG1RZlVzbEhxNEZZTVZ0NzNnNzd5Q2lBdm5hMDF2Um9GSE5rOGpKWVVfRS1ObEd6OWEycWM20gFuQVVfeXFMTWtwdjJDbGg5SEp3YTg4OF9YeGR3a0NvdXVKM056UktJd0JVTEQwU2dVQ2RWeEs3RGZnTTlEeUhBbmFXeFFzdUZtQ0ZHNXBLQVB1MW1kZ0ZBUnRPTDZCUEJMSmZXM2N1WXMyaFQ1eXc?oc=5"
   },
   {
    "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
@@ -1138,10 +1132,46 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rQkhhQi0yQ000eVFHWTZmaWpDVDBjLTFQRkQtTWpieGQxTE9aYVRTRDJYdUhnbTRmN0ZUV3g5NUFUbHpEYk85T1FKV0RyVXhpVEpEVzJ5SEstaGZOZkExNGdqcVdLNjIzOVJteUN5blBMVVdXZFNJddIBeEFVX3lxTE5LeW94d1dMZmw4VGZUZUFoUURBVjhuY1dnR1pFLXJKdWdYTFVqLW91WXlmVTNLZWhnQ3RaeWJzR1Y3ODVRUTM0WmVCTktFM1Vhdk1DTS1JbmUtZldWWkQtd1BLc0M3RGVEekRLQUJfX2ttXzRhaWRVRw?oc=5"
   },
   {
-   "title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수",
+   "title": "비트코인, 한때 4만 달러선도 '위태'…2024년 1월 이후 최저",
+   "source": "뉴스핌",
+   "time": "2026-12-06T01:53:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CcXRRYTZWSXJWWUtVaWdpdDhHNm9YbTYwVWIzN0FFRG5mUm5lNEhETW01X2oxcWRUN0NkbzUySF93WDR4c2NMb1pnZjFvM2JCSVVyWEY5RGJueF9G?oc=5"
+  },
+  {
+   "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보)",
    "source": "연합인포맥스",
-   "time": "2026-12-05T10:11:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cc2ZZV0xVWGZuNHpvRGxMSmw5bl9EcF9RelVoQmpIV2RNMWdQTkhxdjF2NTNfMFRhT2NSNDhKRHJUQlZfRUNLUWZ2V2pHYk9uRUVucUctTmk2WkxNOVphcmpWaUhGRF9PU2E5cEVJRE0?oc=5"
+   "time": "2026-12-04T12:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5"
+  },
+  {
+   "title": "[이용웅 칼럼] 디지털 금의 추락인가, 신뢰의 붕괴인가…비트코인의 정치경제학",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-05T13:53:54+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92NTZSUGt0TWpoTFBNbHBHcGJHeUlWTDcyTWR3LU9VMzE2ZWZMdE9aYTJXYk96TldIWFM4RllIUkxXMjFRNjBYUGpobjV2dFVLSjF3N0FQeEpNQXF4SDJsaDUwdDlnT0U2YVE?oc=5"
+  },
+  {
+   "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+   "source": "YTN",
+   "time": "2026-12-05T10:16:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSXRiYjQ3eXZYWkVKOGI4RWt5bkN2VjNBS3pkQnJ4NnVqdHZ1ekQxbmo4TWlIRGRFTkR6ZkN5eklBd0swc0NkeGxoZ3A2WDVWNXd2MGhBOW9WVE1wS1RpQWp2dERvS1RSbnlUZEg4bw?oc=5"
+  },
+  {
+   "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로",
+   "source": "한겨레",
+   "time": "2026-12-05T22:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BNGxvOU4tanA2OHljNjk3VThFNktyRk42X3phZXJCdklLY3VuQk1IYkh5YzVyNHVXX3RCNFg3dEhXdlFXcjhIcFA2Y3NUVUVDUUdhaGxsSm9PRDQ3RWRZU054eXhpWHc?oc=5"
+  },
+  {
+   "title": "사토시 나카모토가 깨어났다? 비트코인 시장이 공포에 빠진 이유",
+   "source": "주간경향",
+   "time": "2026-12-05T22:29:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JNHpqLXVweXFZdFZmMXRadjRuckg3b1lBYXpLRVlVdVB4cVFVdjRvVDZPcTVabmRPT1h3NGdRS3E1OVpScDBRVDY0bUlKRDZIclNxaU1zc3NVSTE0YlE?oc=5"
+  },
+  {
+   "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+   "source": "한국경제",
+   "time": "2026-12-04T17:43:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NHlzUlZOY09qR2JPSkU4VHRIaDZ4VVRZYnV3NzdTWTk0clp6aks4QTZxTnJmTERnUTJDMDRRem9UdU9fYVVjSHNzNEdGQjlnLTc3MFhLTEsxQQ?oc=5"
   },
   {
    "title": "‘AI가 뚫을라’ 암호 보안 공포…비트코인 ‘5만 달러’ 붕괴",
@@ -1150,46 +1180,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qMmI2enA5dGkxZFBrcjRZWGY3Q1h6M2w2Y2dqX0dfMDBsTW9BZElHcEEtZkxDdXFXRHV6d3duZWxKbUZaS3Z1ZW9OLWNHRm9Vb2JRRg?oc=5"
   },
   {
-   "title": "보안 우려에 기관투자자 신뢰 흔들려…비트코인 4만5천 달러 밑돌아",
+   "title": "[가상자산] 비트코인 6000만원선 무너져…52주 최저 경신 By FinancialPost",
    "source": "Investing.com 한국어",
-   "time": "2026-12-05T15:47:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxZTZvcUphRGtiQVRySnY1eGNSaGtFMGtlb2FrUmZuUEpIM2Z1QlZ0ZE0zTDFVWEdOaEt4b1NyNXVIcFRGbUpDMVU2eFNNNExGcmZIb3ZtS0U4Y090QUZvTUR0b0ZjWjdUYnNqbjJhTHFLSkk?oc=5"
+   "time": "2026-12-05T20:57:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWHpPNXpxQU1RMWNmbXgzT2Y5Y3ZMWlZhOGdSbzdGNmt3QjNYS2Q5UjAzSTJlQUIwZmhfeXUyRWV3OVdJVHZJSFJKaGdWakJUQm1RSnN3bVZ5UmFqYzB1aExuU24wNTQtUF94aEtaWHk?oc=5"
   },
   {
-   "title": "비트코인 5만 달러 붕괴…AI발 암호해독 공포",
-   "source": "연합뉴스TV",
-   "time": "2026-12-05T19:45:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CekFSTl9EOE1UOFpBU2NaRHp6bURkc1Y1WWJYRld6VTN4MEZCVlRTT1VwUU5UckxFWFRVYkNBUjJkQ19JUE9FZzlfOUc1U0VuejI5RWFoYmEtX1dscVJoR1hRZ09EcDA?oc=5"
-  },
-  {
-   "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
-   "source": "한겨레",
-   "time": "2026-12-05T15:59:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5"
-  },
-  {
-   "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
-   "source": "매일경제 마켓",
-   "time": "2026-12-05T08:33:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUHhwYnc0SVYwLUIyMkpWTVlHTE8weXUybVFLeWI0cVdSRjJxSWxZSnhCSWhOY0hYMWFOR2hkZ003dzlBUDJDaEhzY05XdXFpdFE?oc=5"
-  },
-  {
-   "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락",
-   "source": "기호일보",
-   "time": "2026-12-05T12:08:47+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5"
-  },
-  {
-   "title": "비트코인 급락...유통량 58% 손실권",
-   "source": "KBC광주방송",
-   "time": "2026-12-05T09:39:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00MUN4Um10QVowREN4NzdCTEk4NHQ2THdGOXM0c2JhY3A2NE9QMTFRMDgyaVpvNlZLQ0lmRHJBTU5ndzJqOEVNbzVEUm1sMTA2WGQ1UFYyZk8yeGdHWkxiLQ?oc=5"
-  },
-  {
-   "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
-   "source": "연합뉴스",
-   "time": "2026-12-05T07:25:27+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQ24wZl9qZkFCNjVWSkZhMzFxbE9UQkpaQll0MDV6cmtGWS1JcTNNNDgxVWUwVjRuRUNjWGFJRnpaaThJVlFXSFg4T19veUxzUS11TVNVQkdYWVnSAWBBVV95cUxPRVRWeDAzdE5JVml2WExTVU8yNkNNWi10eGFraGE1aWtVYjlSZzd0MTJtRjZ1cUlZbHpsSWx2ckdRYjhYcXVzQUxVME1QeWhUbldZWWZqMDRWazVQTURaY0M?oc=5"
+   "title": "AI·양자컴퓨팅發 보안 공포···비트코인 한때 5900만원대로 추락",
+   "source": "시사저널e",
+   "time": "2026-12-05T17:07:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BaUVNdDhla2VfQUMwRVd5bmV0dkdLU2RLSHUyM3d3UWxjTXVXNkVGUjdGV1VWdzIwdTJlOFIzWEhNVTR5b2E5R21kaVN4QU5IYzNKakhjd1Y3RlMzMkFxZDktWS04S1c2ajFmVVIzNFN3Z9IBdkFVX3lxTE9vZVp2R1FETVUyRGo4R09XOTBIZFlvSzJkYVFfbUFkbnVFQTBFek1KY185WGFYOVdyWjZhR3prRURJUEVaYVVzNGFXZ3RSRkF2THJYd09qNUhPTFdoU2dCSFAxTUtsR3hUT19Ua3FwODZxdUtiS3c?oc=5"
   }
  ]
 }
