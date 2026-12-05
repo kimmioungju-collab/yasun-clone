@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:36:53.271852+09:00",
+ "updated": "2026-12-05T12:02:55.861411+09:00",
  "quotes": {
   "k200": {
    "price": 812.65,
@@ -141,7 +141,7 @@
   },
   "kosdaq": {
    "price": 711.39,
-   "prev": 732.2,
+   "prev": 756.13,
    "spark": [
     737.31,
     732.75,
@@ -186,15 +186,9 @@
    ]
   },
   "nq": {
-   "price": 26909.25,
+   "price": 26925.0,
    "prev": 27656.5,
    "spark": [
-    26927.75,
-    26976.75,
-    26976.0,
-    26978.75,
-    27000.25,
-    26970.25,
     26997.0,
     26976.25,
     26969.75,
@@ -227,20 +221,20 @@
     26895.25,
     26912.75,
     26904.5,
-    26903.5,
-    26909.25
+    26902.25,
+    26929.5,
+    26936.25,
+    26932.5,
+    26885.75,
+    26912.0,
+    26925.0,
+    26925.0
    ]
   },
   "es": {
-   "price": 7299.75,
+   "price": 7300.25,
    "prev": 7415.5,
    "spark": [
-    7302.5,
-    7311.5,
-    7308.75,
-    7307.25,
-    7312.25,
-    7306.5,
     7312.25,
     7307.75,
     7306.5,
@@ -274,12 +268,18 @@
     7298.75,
     7298.75,
     7298.0,
-    7299.75
+    7301.75,
+    7302.25,
+    7301.5,
+    7294.5,
+    7298.75,
+    7300.25,
+    7300.25
    ]
   },
   "ndx": {
    "price": 24186.78,
-   "prev": 24773.02,
+   "prev": 24773.0,
    "spark": [
     24218.9258,
     24223.7852,
@@ -325,7 +325,7 @@
   },
   "sox": {
    "price": 9362.482,
-   "prev": 10002.294,
+   "prev": 10002.3,
    "spark": [
     9424.9941,
     9448.3311,
@@ -416,15 +416,9 @@
    ]
   },
   "wti": {
-   "price": 83.02,
+   "price": 83.07,
    "prev": 84.36,
    "spark": [
-    82.88,
-    82.95,
-    83.05,
-    83.05,
-    83.18,
-    83.2,
     83.15,
     83.26,
     83.31,
@@ -458,20 +452,19 @@
     83.02,
     83.02,
     83.02,
-    83.02
+    83.02,
+    83.04,
+    83.06,
+    83.08,
+    83.09,
+    83.07,
+    83.07
    ]
   },
   "brent": {
-   "price": 91.47,
+   "price": 91.63,
    "prev": 92.94,
    "spark": [
-    91.43,
-    91.36,
-    91.42,
-    91.5,
-    91.56,
-    91.53,
-    91.65,
     91.68,
     91.63,
     91.7,
@@ -504,19 +497,20 @@
     91.52,
     91.46,
     91.47,
-    91.47
+    91.5,
+    91.47,
+    91.49,
+    91.47,
+    91.49,
+    91.42,
+    91.44,
+    91.63
    ]
   },
   "gold": {
-   "price": 3810.0,
+   "price": 3783.3,
    "prev": 3770.9,
    "spark": [
-    3781.8999,
-    3780.6001,
-    3782.8,
-    3784.3999,
-    3784.3999,
-    3781.7,
     3790.2,
     3790.5,
     3791.3,
@@ -550,19 +544,19 @@
     3809.2,
     3810.1001,
     3808.7,
-    3810.0
+    3813.3,
+    3815.0,
+    3814.7,
+    3815.7,
+    3820.3999,
+    3820.1001,
+    3783.3
    ]
   },
   "silver": {
-   "price": 46.34,
+   "price": 46.123,
    "prev": 46.383,
    "spark": [
-    46.12,
-    46.145,
-    46.18,
-    46.24,
-    46.265,
-    46.16,
     46.275,
     46.255,
     46.255,
@@ -596,19 +590,19 @@
     46.3,
     46.34,
     46.285,
-    46.34
+    46.36,
+    46.395,
+    46.395,
+    46.385,
+    46.48,
+    46.5,
+    46.123
    ]
   },
   "gas": {
-   "price": 3.557,
+   "price": 3.584,
    "prev": 3.659,
    "spark": [
-    3.554,
-    3.565,
-    3.57,
-    3.578,
-    3.583,
-    3.582,
     3.576,
     3.587,
     3.593,
@@ -642,7 +636,13 @@
     3.561,
     3.56,
     3.555,
-    3.557
+    3.557,
+    3.556,
+    3.553,
+    3.556,
+    3.554,
+    3.553,
+    3.584
    ]
   },
   "vix": {
@@ -692,14 +692,9 @@
    ]
   },
   "usdkrw": {
-   "price": 1316.4,
+   "price": 1318.08,
    "prev": 1317.52,
    "spark": [
-    1317.73,
-    1318.0601,
-    1317.15,
-    1318.1801,
-    1317.29,
     1318.09,
     1317.37,
     1317.66,
@@ -733,116 +728,107 @@
     1317.36,
     1316.89,
     1317.8199,
-    1316.63,
-    1316.4
+    1316.61,
+    1316.73,
+    1316.6899,
+    1316.35,
+    1317.37,
+    1318.08,
+    1318.08
    ]
   },
   "btc": {
-   "price": 48252.82,
-   "prev": 52761.32,
+   "price": 44013.25,
+   "prev": 45419.41,
    "spark": [
-    49654.8008,
-    49542.4883,
-    49596.0312,
-    49515.5898,
-    49616.6719,
-    49255.8984,
-    48869.2305,
-    49233.6602,
-    49411.3281,
-    49562.6719,
-    49489.1914,
-    49280.4492,
-    49389.6914,
-    49323.9102,
-    49184.3516,
-    49091.0781,
-    48767.3789,
-    48876.4102,
-    48652.0,
-    48510.0195,
-    48269.4414,
-    48375.6016,
-    48182.5195,
-    48148.2695,
-    47701.0391,
-    48465.6484,
-    48459.7305,
-    48047.3398,
-    48256.7305,
-    48242.3906,
-    48692.8711,
-    48482.6289,
-    48305.9102,
-    48284.4492,
-    48523.2305,
-    48170.8398,
-    47871.8594,
-    48267.6797,
-    48173.3086,
-    48252.8203
+    45141.6094,
+    44766.8594,
+    44709.7109,
+    45303.7383,
+    45134.7617,
+    45184.4805,
+    44874.6992,
+    44779.1914,
+    44500.0,
+    44704.4883,
+    44328.5703,
+    43921.9609,
+    43905.3398,
+    44520.8398,
+    44455.4883,
+    44532.6211,
+    44267.0,
+    44028.3398,
+    44053.4609,
+    43910.0508,
+    43673.0781,
+    43852.5781,
+    43317.5586,
+    43273.9883,
+    43408.7695,
+    43886.0508,
+    44683.1016,
+    44546.2695,
+    44100.2188,
+    44087.7695,
+    43850.3086,
+    43613.7305,
+    43415.5898,
+    43802.1797,
+    43719.9883,
+    43934.0781,
+    44119.7891,
+    44013.25
    ]
   },
   "eth": {
-   "price": 1510.56,
-   "prev": 1611.6808,
+   "price": 1389.51,
+   "prev": 1413.0953,
    "spark": [
-    1550.02,
-    1545.53,
-    1549.09,
-    1544.75,
-    1546.78,
-    1541.66,
-    1538.41,
-    1548.88,
-    1554.9399,
-    1561.6801,
-    1557.36,
-    1552.46,
-    1552.95,
-    1551.9,
-    1551.73,
-    1548.72,
-    1544.25,
-    1549.11,
-    1545.53,
-    1535.25,
-    1535.53,
-    1535.54,
-    1532.5699,
-    1522.08,
-    1514.09,
-    1535.4301,
-    1531.92,
-    1525.75,
-    1531.78,
-    1527.59,
-    1535.85,
-    1529.35,
-    1522.9,
-    1519.14,
-    1522.61,
-    1511.0,
-    1504.64,
-    1511.52,
-    1508.1899,
-    1510.5601
+    1411.9301,
+    1407.28,
+    1406.55,
+    1422.78,
+    1417.24,
+    1417.4,
+    1410.21,
+    1407.95,
+    1402.97,
+    1411.1,
+    1399.13,
+    1392.5,
+    1389.14,
+    1395.5601,
+    1386.66,
+    1391.71,
+    1387.91,
+    1376.86,
+    1379.16,
+    1375.0699,
+    1370.12,
+    1372.5,
+    1361.2,
+    1362.46,
+    1368.01,
+    1375.8,
+    1400.49,
+    1395.0,
+    1390.27,
+    1394.73,
+    1382.9399,
+    1372.8101,
+    1368.23,
+    1376.92,
+    1373.8101,
+    1385.4399,
+    1392.51,
+    1389.51
    ]
   },
   "eurkrw": {
-   "price": 1424.9,
+   "price": 1426.4,
    "prev": 1425.3,
    "spark": [
-    1426.1,
-    1426.1,
-    1425.8,
-    1426.0,
-    1426.0,
-    1426.2,
-    1426.1,
-    1426.6,
-    1426.4,
-    1426.1,
     1426.3,
     1426.3,
     1426.0,
@@ -872,23 +858,23 @@
     1425.0,
     1426.0,
     1425.3,
-    1424.9
+    1424.9,
+    1425.3,
+    1425.3,
+    1425.4,
+    1424.6,
+    1426.4,
+    1426.4,
+    1426.4,
+    1426.4,
+    1426.4,
+    1426.4
    ]
   },
   "jpykrw": {
-   "price": 8.17,
+   "price": 8.18,
    "prev": 8.171,
    "spark": [
-    8.181,
-    8.181,
-    8.178,
-    8.179,
-    8.18,
-    8.181,
-    8.18,
-    8.183,
-    8.182,
-    8.179,
     8.179,
     8.178,
     8.177,
@@ -918,29 +904,23 @@
     8.171,
     8.177,
     8.173,
-    8.17
+    8.17,
+    8.173,
+    8.173,
+    8.173,
+    8.169,
+    8.18,
+    8.18,
+    8.18,
+    8.18,
+    8.18,
+    8.18
    ]
   },
   "cnykrw": {
-   "price": 197.476,
+   "price": 197.68,
    "prev": 197.817,
    "spark": [
-    197.711,
-    197.757,
-    197.781,
-    197.696,
-    197.7,
-    197.729,
-    197.702,
-    197.598,
-    197.616,
-    197.628,
-    197.576,
-    197.577,
-    197.541,
-    197.582,
-    197.654,
-    197.613,
     197.619,
     197.661,
     197.727,
@@ -964,16 +944,29 @@
     197.458,
     197.595,
     197.491,
-    197.476
+    197.476,
+    197.555,
+    197.545,
+    197.57,
+    197.467,
+    197.719,
+    197.719,
+    197.719,
+    197.719,
+    197.719,
+    197.719,
+    197.68,
+    197.68,
+    197.68,
+    197.68,
+    197.68,
+    197.68
    ]
   },
   "usdjpy": {
-   "price": 160.7,
+   "price": 160.706,
    "prev": 160.823,
    "spark": [
-    160.662,
-    160.658,
-    160.66,
     160.632,
     160.601,
     160.618,
@@ -1009,23 +1002,17 @@
     160.676,
     160.689,
     160.704,
-    160.705,
-    160.7
+    160.717,
+    160.737,
+    160.713,
+    160.717,
+    160.706
    ]
   },
   "eurusd": {
-   "price": 1.0832,
+   "price": 1.083,
    "prev": 1.0821,
    "spark": [
-    1.083,
-    1.0832,
-    1.0831,
-    1.0832,
-    1.0834,
-    1.0833,
-    1.0834,
-    1.0833,
-    1.0834,
     1.0834,
     1.0833,
     1.0832,
@@ -1055,20 +1042,23 @@
     1.0832,
     1.0832,
     1.0832,
-    1.0832,
-    1.0832
+    1.0831,
+    1.083,
+    1.0831,
+    1.0831,
+    1.0831,
+    1.083,
+    1.083,
+    1.083,
+    1.083,
+    1.083,
+    1.083
    ]
   },
   "dxy": {
-   "price": 104.934,
-   "prev": 105.039,
+   "price": 104.898,
+   "prev": 104.898,
    "spark": [
-    104.927,
-    104.927,
-    104.93,
-    104.918,
-    104.915,
-    104.912,
     104.889,
     104.902,
     104.894,
@@ -1101,8 +1091,14 @@
     104.928,
     104.936,
     104.926,
-    104.932,
-    104.934
+    104.928,
+    104.938,
+    104.942,
+    104.958,
+    104.946,
+    104.943,
+    104.945,
+    104.898
    ]
   }
  },
@@ -1114,22 +1110,22 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZUVLZThoMmR3UzFUMThCaVJ1TUoyeVBRTFNMNEVyaXJtLU05REVCbDZBcWF6alJVTE5sMjVQcGlFa0FzbEJWOHRjcGRFV2RfbFp5aHJXc1NlNFh1VWFyc1VKTmRyZ2UtUTRyNnVZR2JGcHpo0gF0QVVfeXFMTUtsVnZFcWg0UGJyeXo3eGxDcFFINTZXdzJhV011RWNzMnpXMXlQYU1BdEZxc1Y3YXl2NW12bEowM3Nwa1NqUDkyUGFpOXVaeEhRd1FPOGlPVHo2bGtWREJsV0lxcVdlUnNpQlV3Znpub0NFWUQ?oc=5"
   },
   {
+   "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+   "source": "연합뉴스",
+   "time": "2026-12-05T07:25:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQ24wZl9qZkFCNjVWSkZhMzFxbE9UQkpaQll0MDV6cmtGWS1JcTNNNDgxVWUwVjRuRUNjWGFJRnpaaThJVlFXSFg4T19veUxzUS11TVNVQkdYWVnSAWBBVV95cUxPRVRWeDAzdE5JVml2WExTVU8yNkNNWi10eGFraGE1aWtVYjlSZzd0MTJtRjZ1cUlZbHpsSWx2ckdRYjhYcXVzQUxVME1QeWhUbldZWWZqMDRWazVQTURaY0M?oc=5"
+  },
+  {
+   "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+   "source": "매일경제 마켓",
+   "time": "2026-12-05T08:33:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUHhwYnc0SVYwLUIyMkpWTVlHTE8weXUybVFLeWI0cVdSRjJxSWxZSnhCSWhOY0hYMWFOR2hkZ003dzlBUDJDaEhzY05XdXFpdFE?oc=5"
+  },
+  {
    "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
    "source": "한국경제",
    "time": "2026-12-04T17:43:01+09:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NHlzUlZOY09qR2JPSkU4VHRIaDZ4VVRZYnV3NzdTWTk0clp6aks4QTZxTnJmTERnUTJDMDRRem9UdU9fYVVjSHNzNEdGQjlnLTc3MFhLTEsxQQ?oc=5"
-  },
-  {
-   "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보)",
-   "source": "연합인포맥스",
-   "time": "2026-12-04T12:00:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5"
-  },
-  {
-   "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
-   "source": "연합뉴스",
-   "time": "2026-12-05T05:43:26+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNME8xNTJEWmhfVVZYbklUTU1XcHY0Y0hrX1hYdnl1VzFCNHZSNGhsN3k2UDVwalpOMFhSZ2k4bm5DNkRlOHV0b3o1cURDTzZVcWlhcXhpNW1XZjDSAWBBVV95cUxNa0lxYjEzS09rbnRONl84eDZVNkJpb1VwNEgyRG52RGh1M09OZ2kyc3ctRjA1alJmWlZlRTJnaHFfMmh4c01FXzh4VHpEaENjN3BqQmFlMVFqR3VGcGx6VEE?oc=5"
   },
   {
    "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
@@ -1138,58 +1134,58 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5"
   },
   {
+   "title": "비트코인 급락에 유통량 58% 손실권…변동성 확대",
+   "source": "SBS Biz",
+   "time": "2026-12-05T10:40:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkVkFHNWRmMjdEQlpXNHJkTld1YVBqaXE2VlM4dkRzTmRKMHlNSGFETU52a0xOd2syZUhqRlFnNFRzWGkza3g5VGk0YjluRllHQ0ow0gFYQVVfeXFMTkxOaEhxdnlWVjlJY2xSX04zbzRWTlZ3TU9PSE45NWhMZ25CN2d4RU8tRVBYLURyMWJPX0RpUWFqY1hjLTU4VjlXZmdZS1VKSnRTR096ZVVmbg?oc=5"
+  },
+  {
+   "title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수",
+   "source": "연합인포맥스",
+   "time": "2026-12-05T10:11:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cc2ZZV0xVWGZuNHpvRGxMSmw5bl9EcF9RelVoQmpIV2RNMWdQTkhxdjF2NTNfMFRhT2NSNDhKRHJUQlZfRUNLUWZ2V2pHYk9uRUVucUctTmk2WkxNOVphcmpWaUhGRF9PU2E5cEVJRE0?oc=5"
+  },
+  {
+   "title": "비트코인 급락...유통량 58% 손실권",
+   "source": "KBC광주방송",
+   "time": "2026-12-05T09:39:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00MUN4Um10QVowREN4NzdCTEk4NHQ2THdGOXM0c2JhY3A2NE9QMTFRMDgyaVpvNlZLQ0lmRHJBTU5ndzJqOEVNbzVEUm1sMTA2WGQ1UFYyZk8yeGdHWkxiLQ?oc=5"
+  },
+  {
+   "title": "AI 암호 위협에 비트코인, 2년 4개월 만에 5만 달러 선 붕괴",
+   "source": "Chosunbiz",
+   "time": "2026-12-05T07:10:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEVfcEg4MzBSc3dyM2pBME1nUkR2T1FLNWhuRE41V1pRRmZNb3dDal9TekNlLXI0b25OWW8ybFhVdFJzTm9Ebl8zLTR6WmVQZkRXTTJneFlhTnlRQkRsMndpMW44X19ZSmtnS253UlF4WTZFTWxfaml5dFYxYmRob9IBlAFBVV95cUxNOGs4RllzLVpySEhDVVdVYmVRU3lkSGhxSy1CaE9PempCNkhvblFEQW9rUWlRYWZWLVEwM05kX1QwMnBvNk1hd3hJclR2ci1abDR2MmNpRlh6NkdiSk03S0N4eGIxbndPRWw3Nm9lUG1qMFdNNEV5dzdZenIwbHVKX0VUMDdJMm8zX0dpUlBneHNwZG5k?oc=5"
+  },
+  {
+   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+   "source": "머니투데이",
+   "time": "2026-12-05T09:04:33+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5"
+  },
+  {
+   "title": "비트코인, 2년 4개월 만에 5만 달러선 붕괴…AI발 암호체계 무력화 우려에 급락",
+   "source": "동아일보",
+   "time": "2026-12-05T10:00:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80RFZSeUlMQnFNOHRnYzJRMXhiYWIycldWdC1QQ0lpQmdOUlJvbnUtWG9sY3VnSUJpQkZrUVhfdlpRTWZuSlhFaWMxQUlXVXdFX0IzZkMtQk1ycWNfYXFfZDI4REpkZ2NaM1pVN3RFZFJRbjjSAWZBVV95cUxNV2NUTng4ejN5YVVjeHMtaHpQMkZ6cmh2UTVoX1FtWWlfbTd1T1JvdFoxWnA5LVNxeDRKOTBiNlJZTEs5WlRJZndveFpSejJMamF5aF93V2FCZ3NfN2RKbFhyUHpUUWc?oc=5"
+  },
+  {
+   "title": "AI 암호위협에 비트코인 5만달러 깨졌다",
+   "source": "연합뉴스TV",
+   "time": "2026-12-05T08:30:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jVmw5NWZLZmFXeGlzZHRISnUzXzRaRXMzNHQwWEctczkxWld2M0ZlVWhETDBBUFl0WnV4VXFsY0w4LUFWVWxtcUt5X09mUG42NFNES0tJeWtPVm1QSEh3RUFiZkwtTDg?oc=5"
+  },
+  {
    "title": "스페이스X·앤트로픽 락업 해제, 나스닥100도 흔들릴까요?",
    "source": "CME Group",
    "time": "2026-12-04T22:07:05+09:00",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXFDa2pDNmJYdnR6ZGg3Qy1uMW84bGJkdXJRWjNGWjhBanQ3UEMwanRiS252bDRhSENQXzB4R3RKeWhpNGcwdUphbzlrSGY4UUhhcmFiYllJNm1HdERlMEc3UE5FTHllNWxzWlpMdVEyMXFnQWdVSmlSdEJ3N1E4Q2pRbFZLS28?oc=5"
   },
   {
-   "title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
-   "source": "주간조선",
-   "time": "2026-12-04T23:37:56+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZjUtMnlveHVqZUtvMnpUWGp6cjlpSHQtR08xcFExM2pvZnl5bVBDNjhBSE9rZzlOOW9KSUVvYkxINWpLcE1kX3FuajNUMTdlaDZhemVHVWM0V1JPYVlOWHVNRWtSTHB4T2Z3?oc=5"
-  },
-  {
-   "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-   "source": "머니투데이",
-   "time": "2026-12-04T14:28:22+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5"
-  },
-  {
-   "title": "코스피, 7거래일 만에 하락 마감…삼전·닉스 6% 넘게 떨어져",
-   "source": "KBS 뉴스",
-   "time": "2026-12-04T16:01:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wei1jekZzNlJQR0hKX3UzQU1KWnZUU3V3SEp2VVRwS2xwVWdIR285VnQwY3NSbVN5SnJuVnhud19qLVJkcGxqVDdaRDlhS1k5aG5iNi04ZERRQnhhQVE4NmZaakhrZw?oc=5"
-  },
-  {
-   "title": "비트코인, 투매 지속에 6.5% 급락…결국 5만달러 밑으로(종합)",
-   "source": "KB Think",
-   "time": "2026-12-05T04:38:32+09:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLThZUVhWaHEzX2dnb1lGR0VqYzB6ZUQ3dFNVTm9hdzVVQkRzeXZKaHVKaU1PdFBLZG5pelFsSzlUYkNZLTNOT3J3QW1aaW1Wc0JNcS1ZQ1FjVW52dVMzTHVMOTlWQl9Bb0U5VHg1aFFkQQ?oc=5"
-  },
-  {
-   "title": "AI 보안 우려에 … 비트코인 가격, 2년 만에 최저치",
-   "source": "BBC",
-   "time": "2026-12-04T17:48:45+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzcnRuelF4UU1OVWNnME5fZWI3V05HRnJMbmROZjNBc1IwYTRHeVRMMTlSbVdRa3d6MElhbXlBdTB2Y3pGOEZQYlRsVmpMaEdodzNkelZTME43VUstNmc?oc=5"
-  },
-  {
-   "title": "스탠다드차타드, 비트코인 보안 취약성 경고…2030년까지 가격 전망 하향",
-   "source": "Investing.com 한국어",
-   "time": "2026-12-05T02:01:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GVmVJckRuWnZqVEViY2hQY21nOTAzWHBVc1pJczR3MThLZDBPOGw5TVRJbDJ0YUxUaEpUdVZnRXdrNkVrU1dSY0F3TUlwdEdheXV0Nng3dWJ1YTZ4aldFS3N2NHREalpZSF81U0RQNVVwMm8?oc=5"
-  },
-  {
-   "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-   "source": "동아일보",
-   "time": "2026-12-05T01:40:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5"
-  },
-  {
-   "title": "[뉴욕증시] 오픈AI·비트코인에 발목 잡힌 연말 랠리…필리 6.4%↓",
-   "source": "연합인포맥스",
-   "time": "2026-12-05T06:22:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOZFY3YmMwVVZwWHhVR2R3cVZoMzQ0bHUzSnJDZHBNN21tdjdvcGhvcTBuekdWSThPZ0l0b3B4d1JBcUEzcVJhNWFaV0xJT2VNd2I5TFhtSkVvY0ptTlo2bmNZc1BLc3BuOW9TT1FwWU4?oc=5"
+   "title": "“비트코인 믿고 버텼는데”…3년치 상승분 증발, 장기 침체 경고",
+   "source": "에너지경제신문",
+   "time": "2026-12-05T10:35:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wRzlBS0U3YVpXeTRhWmFTb19BbkJxOWtFSWNDX2NSLWlCWUhxZ0FGdTRCYlJ0SGVFRElsSzZSSDRHemoxLVZzSk1mSm5MbnR3OG0yeXlaSjNDZFVVUlBuQzln?oc=5"
   }
  ]
 }
