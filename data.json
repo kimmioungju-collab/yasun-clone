@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:27:43.704416+09:00",
+ "updated": "2026-12-13T03:45:41.348051+09:00",
  "quotes": {
   "k200": {
    "price": 776.22,
@@ -186,9 +186,10 @@
    ]
   },
   "nq": {
-   "price": 26348.5,
+   "price": 26322.5,
    "prev": 26015.0,
    "spark": [
+    26469.5,
     26468.25,
     26444.5,
     26431.0,
@@ -227,14 +228,14 @@
     26342.0,
     26341.25,
     26348.0,
-    26348.5,
-    26348.5
+    26322.5
    ]
   },
   "es": {
-   "price": 7082.75,
+   "price": 7068.75,
    "prev": 7053.0,
    "spark": [
+    7115.25,
     7114.75,
     7109.0,
     7108.25,
@@ -273,13 +274,12 @@
     7083.25,
     7084.25,
     7084.75,
-    7082.75,
-    7082.75
+    7068.75
    ]
   },
   "ndx": {
    "price": 23587.96,
-   "prev": 23334.34,
+   "prev": 23334.3,
    "spark": [
     23627.5312,
     23658.3184,
@@ -325,7 +325,7 @@
   },
   "sox": {
    "price": 9167.838,
-   "prev": 8794.945,
+   "prev": 8794.95,
    "spark": [
     9164.5732,
     9189.1201,
@@ -416,9 +416,10 @@
    ]
   },
   "wti": {
-   "price": 76.95,
+   "price": 77.2,
    "prev": 81.91,
    "spark": [
+    77.19,
     77.3,
     77.3,
     77.46,
@@ -457,14 +458,14 @@
     76.93,
     76.92,
     76.97,
-    76.95,
-    76.95
+    77.2
    ]
   },
   "brent": {
-   "price": 82.74,
+   "price": 83.04,
    "prev": 88.17,
    "spark": [
+    83.32,
     83.38,
     83.41,
     83.52,
@@ -503,14 +504,14 @@
     82.74,
     82.74,
     82.75,
-    82.74,
-    82.74
+    83.04
    ]
   },
   "gold": {
-   "price": 3753.4,
+   "price": 3743.7,
    "prev": 3745.8,
    "spark": [
+    3748.3999,
     3746.5,
     3745.5,
     3749.0,
@@ -549,14 +550,14 @@
     3751.8,
     3753.0,
     3752.2,
-    3753.3999,
-    3753.3999
+    3743.7
    ]
   },
   "silver": {
-   "price": 43.885,
+   "price": 43.682,
    "prev": 44.323,
    "spark": [
+    43.8,
     43.765,
     43.725,
     43.83,
@@ -595,14 +596,14 @@
     43.94,
     43.905,
     43.92,
-    43.885,
-    43.885
+    43.682
    ]
   },
   "gas": {
-   "price": 4.001,
+   "price": 3.971,
    "prev": 3.974,
    "spark": [
+    4.003,
     4.005,
     3.989,
     3.994,
@@ -641,17 +642,13 @@
     4.002,
     4.001,
     3.998,
-    4.001,
-    4.001
+    3.971
    ]
   },
   "vix": {
    "price": 23.25,
    "prev": 26.23,
    "spark": [
-    23.22,
-    23.11,
-    23.11,
     23.11,
     23.01,
     22.92,
@@ -688,11 +685,14 @@
     23.48,
     23.62,
     23.62,
+    23.56,
+    23.35,
+    23.25,
     23.25
    ]
   },
   "usdkrw": {
-   "price": 1324.97,
+   "price": 1323.7,
    "prev": 1330.24,
    "spark": [
     1325.64,
@@ -738,95 +738,95 @@
    ]
   },
   "btc": {
-   "price": 47357.41,
+   "price": 47690.42,
    "prev": 46934.47,
    "spark": [
-    47202.3711,
-    47243.6484,
-    47235.2109,
-    47215.5703,
-    47200.2812,
-    47187.7383,
-    47165.6406,
-    47189.1094,
-    47157.5508,
-    47272.5312,
-    47297.6289,
-    47188.8203,
-    47216.2617,
-    47447.3516,
-    47422.6992,
-    47509.0508,
-    47390.7305,
-    47377.2383,
-    47367.7891,
-    47413.4688,
-    47438.7383,
-    47539.7305,
-    47464.5117,
-    47414.75,
-    47349.7891,
-    47372.0,
-    47394.6406,
-    47400.7617,
-    47360.7383,
-    47463.2109,
-    47400.0703,
-    47350.9805,
-    47384.3906,
-    47398.7812,
-    47378.2891,
-    47410.8203,
-    47389.3906,
-    47387.9609,
-    47403.0508,
-    47357.4102
+    48121.4219,
+    48133.6094,
+    48086.2109,
+    48112.5391,
+    48109.3516,
+    48091.3203,
+    48135.25,
+    48188.6992,
+    48210.5195,
+    48188.7383,
+    48203.4609,
+    48238.7891,
+    48165.7891,
+    48135.8711,
+    48092.1602,
+    47915.7812,
+    47949.9805,
+    47968.2617,
+    47852.3203,
+    47805.5898,
+    47790.3594,
+    47866.0508,
+    47841.5898,
+    47859.0781,
+    47921.5117,
+    47852.9883,
+    47849.3398,
+    47894.5391,
+    47910.3984,
+    47872.0781,
+    47858.6094,
+    47840.9688,
+    47800.0195,
+    47695.6992,
+    47697.8594,
+    47674.8594,
+    47713.7383,
+    47684.2305,
+    47696.7109,
+    47690.4219
    ]
   },
   "eth": {
-   "price": 1454.14,
+   "price": 1458.89,
    "prev": 1448.7328,
    "spark": [
-    1452.15,
-    1452.41,
-    1452.76,
-    1452.21,
-    1451.46,
-    1452.1,
-    1451.64,
-    1452.21,
-    1451.5,
-    1454.0601,
-    1454.54,
-    1451.04,
-    1451.24,
-    1456.83,
-    1456.48,
-    1457.91,
-    1455.51,
-    1455.24,
-    1455.59,
-    1456.59,
-    1455.74,
-    1458.95,
-    1456.53,
-    1455.65,
-    1453.0,
-    1453.83,
-    1455.15,
-    1455.79,
-    1454.85,
-    1456.55,
-    1454.74,
-    1453.54,
-    1454.12,
-    1454.6801,
-    1454.59,
-    1454.8101,
-    1453.8101,
-    1453.96,
-    1455.09,
-    1454.14
+    1472.36,
+    1472.01,
+    1471.97,
+    1473.4399,
+    1473.0601,
+    1471.4,
+    1472.23,
+    1473.41,
+    1473.26,
+    1472.17,
+    1471.5601,
+    1471.88,
+    1469.72,
+    1469.41,
+    1467.9399,
+    1464.16,
+    1465.87,
+    1465.96,
+    1463.78,
+    1462.4301,
+    1461.17,
+    1463.36,
+    1463.59,
+    1463.67,
+    1464.38,
+    1462.78,
+    1462.6801,
+    1463.75,
+    1463.83,
+    1462.9399,
+    1462.58,
+    1463.01,
+    1462.1899,
+    1457.6899,
+    1458.92,
+    1458.5,
+    1459.76,
+    1458.71,
+    1459.33,
+    1458.89
    ]
   },
   "eurkrw": {
@@ -922,7 +922,7 @@
    ]
   },
   "cnykrw": {
-   "price": 198.395,
+   "price": 198.294,
    "prev": 199.264,
    "spark": [
     198.32,
@@ -1063,6 +1063,7 @@
    "price": 105.493,
    "prev": 105.506,
    "spark": [
+    105.527,
     105.536,
     105.534,
     105.512,
@@ -1101,17 +1102,34 @@
     105.493,
     105.496,
     105.507,
-    105.493,
     105.493
    ]
   }
  },
  "news": [
   {
+   "title": "양자컴·AI·긴축 ’삼중고’…비트코인 반등 안갯속",
+   "source": "연합뉴스TV",
+   "time": "2026-12-12T18:38:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JXzhraGxNejF3Zk9QWkhjb0c1aUdSdXI5OFRrUFdZcGhzbXlRM0hsanpRaTcxdU54aFlCMFhCQVlvMFh0bnB6ZmpLU1VGbzhPWmhBTUNXcHNxNTNhcE9SYVpkb0hBR3c?oc=5"
+  },
+  {
    "title": "\"비트코인 3만달러 초반 하락도 가능\"",
    "source": "연합뉴스",
    "time": "2026-12-12T10:30:19+09:00",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fRzVEbVdobEFkaFZoLWs4LWFDSGNsMW9TSGc4UEc0SnRjYW5JeThYUERqb3dqNzk3QkVwWHJTSUItdjJnUmhQRG9yT3FhZWVQVzdxblNDYWVUYjTSAWBBVV95cUxQNTZ3X2hUYVpQYWoxdHZLbzkyY2g0MUpPMUk0bGN0WmNSOG1IY0M1YjF1eUhFeHFqdmhrMTR2OUEtbS15ZzRpV2dFSGxONnBjS2F5d1QzcW10YkFvRlQyZGk?oc=5"
+  },
+  {
+   "title": "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\"",
+   "source": "머니투데이",
+   "time": "2026-12-13T01:07:40+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yY25UYWE5NVFWclpSVGJudm90Vk9iNWp3aTZ2MG9CaWtwTGduRWI3ci0ycGFXMVVtNW1lMHljVkU4a04zdU9YQ1EzNkZiMEdVM215Rk0xYUhzcWc4eUViUmRKWmY0Mk1u0gFuQVVfeXFMTWZNNTdsSC1yQXFNd0pjZktMN1NaeEdHYlMwSnNZclRVbVh1WG84NWhpR3NseWp0UTJWbThPcTlHWHRwM195LWJvOHBidGJ0UUpUcGhDT05ReHhEMElRTzg2Y21zQWJaM2FOSkd4U3c?oc=5"
+  },
+  {
+   "title": "AI 시대의 비트코인: 암호 공격은 얼마나 현실적인가?",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-13T03:21:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrakpreGFwUnJrajNOWWpjZ2JpRHdxVndrc19wYnJXV3ByWlRNeVVVdG1fbk9VMEtpc1VpQlQ5cFNVWERJa2h3WVlvcFlCYXpOUmNsTVdUU1JGb1JrS18zSnBLUkEwWTQ?oc=5"
   },
   {
    "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
@@ -1120,76 +1138,58 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVURwNXI1NGxWMDQ0UWZ3R2ZzamF5Q25JMTNyTmN6VlptZTUzZXVPRDdLZmxYREp5ZDBRT2NIWTBzWklkWDl0d002bkxrNmtkcXRkVUFPU3paeWM?oc=5"
   },
   {
-   "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-   "source": "연합뉴스TV",
-   "time": "2026-12-12T07:10:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBobjRXYlZfVkMtU2xSaE1hSWFsNlZBVmtJWDhwYWNzUGpFTWNJdF9QRkg2aGJrTlIwcFQxcElPVzd4RTJwNXZzc3FsOUFOUFNpSElpYkVQMTlpbnlZYzNTNEdJaVpoNWM?oc=5"
-  },
-  {
-   "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
-   "source": "지디넷코리아",
-   "time": "2026-12-12T09:01:32+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1d1hQWTNyM3R3ZEc0MG15cEQ3eDExZkwxTGN3Umt1ZmJuVHdVMjRicFZBa3lLZTVXUFQtUjZ0cHBNS3kxNC1TUjFDTl95RzNkcjQ2YnBn?oc=5"
-  },
-  {
-   "title": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑",
-   "source": "MBC 뉴스",
-   "time": "2026-12-12T06:47:42+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncnpHX05SWDQ3R3NSWVRWQ0UxZHlpNHNUTTdzZmRwMloxRV9UTDY0a0JBNDRQWG5kMDlaRlJhRDVrcklRRVh6R0dFVjk1ekoza1A3eXlXcHZaaUpDaG8yVmprZHJydFdRYkpxa0ZGbFRwZG1sY2fSAXZBVV95cUxPNWRWVG9USWxSX0wyU0dIMzRPdWxIbzVMZTMzbTJobjhqeEF1WVowXzBCT1JfekNWa0VqbzBBVVlzMVZ2UU1reWluVVRPZHdBZHhPUHd0dGxEVEQzUG5EekdqVnVaMktHM3BRaGVZMmlkMHo0ZjJ3?oc=5"
-  },
-  {
-   "title": "비트코인 더 주저앉나... \"3만달러 초반까지 추락\" 경고 나왔다",
-   "source": "www.hidomin.com",
-   "time": "2026-12-12T10:56:57+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNG52QWpPLTdQTS1sS2dRTl9wOVMySnM4UkY1dG03Wll3Y2M3WDRqbVdNZEJ4Sjl0TVBNODVOZ2RyT1REWFNyRE5NbVlIU041bFFWWXlHLUxnMVR4WnJ2QXV4MFNSdVRTTGc?oc=5"
-  },
-  {
-   "title": "\"부동산 쏠림\" 이유 있네…투자수익 서울부동산 연 12%·코스피 7%",
-   "source": "머니투데이",
-   "time": "2026-12-12T06:26:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRWVnUm9LZW0wdlV6S1o3cXV1ZVNRaDFOUFJ1U0l6ZmtHbmpNcFdEbXpGOXYtYnNyaFU4cndXVGd1Q2VvS2xRQ2poOHRPLXY5RTNoOURoOVBHbzBtOXo1SWg2cVNqdXpT0gFuQVVfeXFMT3JSdWVFWjN4SGRYNWRMYVlVWDB6SVZNemF0Sk1hMU5JMnpyUDZxVHdGSzRNN2FjQU1HQnpubnBvdGhjNW9ZdDg4YXdTclZMY3hmMk55V0lRQkJUNXc0TmJkMFFhU21EZzZwdlpVaVE?oc=5"
-  },
-  {
-   "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
-   "source": "서울신문",
-   "time": "2026-12-12T10:05:18+09:00",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MR1NtTEZHb0wyNm14SkhvX2FjaEVMUlp4akw3dm1xb2laX05qUVJLREtNYTlRejhSX0I2Nl9iNzh3WWV6UHlfclBUNk52ajlxTUNfX0wwa2E4UmlGU0liM3ppdWtObmNjQ3FSSWZwLTN3QlRhalBfSzlaSk9JZw?oc=5"
-  },
-  {
    "title": "코스피, 5% 넘게 급락해 5,000대까지 밀려…코스닥도 3%대↓",
    "source": "매일경제 마켓",
    "time": "2026-12-11T15:35:36+09:00",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wZDUtdFhEdGIzcTRCenFZX29FOG82d2Zpb3lLMXA1VUNEX216VXl3MEJiS2JZc1ItN3FxYzVwOGhNOXdCckQ0cU5LaEN0VFc5bXc?oc=5"
   },
   {
-   "title": "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
-   "source": "비즈워치",
-   "time": "2026-12-12T11:00:02+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNRHNwcnNPcFNuRW5uMmJBeks0QWJmODIzdmFCc1o4MDlvSVVzc2NIMUJnRnNQaHBSYjF5Zkt4QllQM3ZONzNNYVEtbjllcXRyTktRZXp4M3Nac3Q5TjVLWUlJNWtPV01JY3c?oc=5"
+   "title": "\"비트코인 3만 달러대 추락하나\"…해킹·AI 기술 위협에 투자심리 위축",
+   "source": "KBC광주방송",
+   "time": "2026-12-12T13:30:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVFcyOVBvSUtNMGVjS2gwR2dvN0czRUEyNGlqaF9abzZpM2I2ZmRKanc2MmpVc0xzOERheE8xODJ6SnVYOE5NQUlpb29jMzkxOWlCa1VPVmtTUzdlY0dZSg?oc=5"
   },
   {
-   "title": "비트코인, 역대 최장기 하락세에 ‘3만달러선’ 거론",
-   "source": "강원도민일보",
-   "time": "2026-12-12T11:15:54+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QcjlkUGhTNWQyNWl6NDRvdWgwMy15cVRlMUktSV9mbU5nSUVoOUh1Mzd6TFVsWVRxSE52a2xIUXY3MGZkaUJwRC1hcVVCUEVQa1M2aE0wR1ZNZTJhbFlmVWhVMHF4SmpE?oc=5"
+   "title": "[2027 증시전망]JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰",
+   "source": "연합인포맥스",
+   "time": "2026-12-08T20:20:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XdzNhVHR4MDhFaTlWaFRZX1ZTZ21ZdjdqQzZsQVpfbkU3NFZUSXRnM1dLU2tZTUN5em11NEJtdkxJWHZwNUhzRjIwTDZBaHktcVg4MlVxeUR0a1lDelh3VkRZVDQxM3E4MkRoSHpWZjM?oc=5"
+  },
+  {
+   "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-12T20:04:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94LV9EbU5tUjNkNnhkSEFaQm1wa0tBU01nWnE2SFhsRmlUY0lGbDVPdlRrZXJzcFRWQ01HTnZ2aER4ZmRURmd0ODM5RkQ3QVdpUUo5NjFCOTBEbkw0cnh1VXMwSkptQ1ZnN0NWTm1NaFc?oc=5"
+  },
+  {
+   "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+   "source": "매일경제",
+   "time": "2026-12-12T06:12:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TVhQZ285N2NDZkNkMDFVcnVwVkhUeHJTTU8zck9WUTRFODlrOW9taE90TnBmbmRLTlItTW9WWFB5MjN4djJaY3NjWnA0MTdlMkE?oc=5"
   },
   {
    "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 상승",
-   "source": "연합뉴스 한민족센터",
-   "time": "2026-12-12T09:14:07+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HS1hORi1jaVdSbWhNN0RGdFJqQ0ZfaFN6aEZvQ2JoVmg3eEhOM0VxNVpfZ1h4S05xbUozNzk2cmJTc3RQRWd3UWJZMVZldkFjS0JnXzNMbENOLXJnNWhGMVNTZHR5RWVVSzBKQUxvcE9WSjd6?oc=5"
+   "source": "연합뉴스TV",
+   "time": "2026-12-12T09:14:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q0RQUUdaN01WN05qZFhaVFJWTVBoSXh4NUdqdEdoS1I1VnJMclpxNUZMaThsc290YVBnTmQ1VHFLbGtQVW1GT0lkTkxpai1GUU5EVzR1Sjcta1lTdjRaMjh4RWpMUDg?oc=5"
   },
   {
-   "title": "비트코인 보안 뚫을 양자컴퓨터, 아직 없다",
-   "source": "Investing.com 한국어",
-   "time": "2026-12-12T10:43:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55VWN6azVFWDJxTFl4aDVPZ3VfSVdJNkFpbjFFNzJZVEFNMXpjc012ZFVVR3AyM1dpVzRuQWJrbFl4djJzbnJGVnpVNzlaRGtteGExOEVCQmVydXRyQ0FyOXd2OWVwWlFOZU5ZQi1LWUU5djg?oc=5"
+   "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합)",
+   "source": "연합뉴스",
+   "time": "2026-12-12T06:56:49+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVjNxUy01UXM4N3ZseG1uZl9rU2UxaTFJTXNLNjZxbmNKMXBQYVdyOWtpMkw5ZmNpaUxrWVJMQ293THVXM1JZMWdnX1NaYzBYRkxnbjl6a2ZiN1XSAWBBVV95cUxQQTF5Z19oOWlneGd5Skg3cXF5T3lmWVlzSDAzRmc3d2RFOU44SkstWkNRU2Q5OFlwVGROX3pUWTBfRVUwc1FHal8tMXl1VFZ3OUpHQS00YTZCblRidS1ZQXc?oc=5"
   },
   {
-   "title": "'또 폭락' 코스피, 연말까지 이대로 쭉?…다음주가 더 중요해진 이유",
-   "source": "전자신문",
-   "time": "2026-12-11T21:19:41+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lTEJDNkJtcWpGVUJzcHR3eFRnbzVLQlNfZENrOXJYWTAxOWxrRnU3UVRtaHJPMndLalRDRUNtbHNNV3RYcXMwd1V5Y3E4UQ?oc=5"
+   "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+   "source": "머니투데이",
+   "time": "2026-12-11T16:19:08+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5"
+  },
+  {
+   "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
+   "source": "KBS 뉴스",
+   "time": "2026-12-11T09:18:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02anZoYTZhSkpvVHFFQVBhRHV0d1JxZzdTWEozbHRMVFlwT21CS3FycGVKM3E3ZjZvR3A1OFM2MzZJS3pueEhEZFZFV2NfcjBwU01DNEx4TUNXdjA?oc=5"
   }
  ]
 }
