@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:01:43.670943+09:00",
+ "updated": "2026-12-19T16:43:36.675369+09:00",
  "quotes": {
   "k200": {
    "price": 790.88,
@@ -186,37 +186,38 @@
    ]
   },
   "nq": {
-   "price": 28126.0,
+   "price": 28118.25,
    "prev": 27668.0,
    "spark": [
+    28051.25,
     28049.25,
     28052.75,
     28079.5,
     28070.5,
     28059.25,
     28049.75,
-    28051.5,
+    28051.75,
     28035.0,
     28057.25,
     28054.75,
-    28049.25,
+    28048.75,
     28070.25,
-    28074.75,
-    28082.75,
+    28073.5,
+    28082.5,
     28104.25,
     28091.25,
     28087.5,
-    28073.75,
-    28064.5,
-    28052.0,
+    28073.25,
+    28064.75,
+    28051.0,
     28069.25,
-    28078.0,
+    28079.75,
     28082.5,
     28075.0,
-    28066.25,
-    28096.0,
+    28066.75,
+    28095.75,
     28130.0,
-    28115.5,
+    28115.25,
     28112.5,
     28138.75,
     28108.0,
@@ -227,14 +228,14 @@
     28114.25,
     28110.5,
     28120.0,
-    28126.0,
     28126.0
    ]
   },
   "es": {
-   "price": 7373.0,
+   "price": 7372.0,
    "prev": 7260.75,
    "spark": [
+    7361.25,
     7361.5,
     7361.5,
     7367.0,
@@ -246,11 +247,11 @@
     7361.25,
     7359.75,
     7361.25,
-    7366.5,
+    7366.25,
     7367.0,
     7370.5,
     7374.0,
-    7372.0,
+    7372.25,
     7371.0,
     7368.75,
     7363.25,
@@ -267,13 +268,12 @@
     7374.75,
     7372.75,
     7374.25,
-    7371.75,
+    7372.0,
     7372.75,
     7372.25,
     7372.25,
     7371.0,
     7371.75,
-    7373.0,
     7373.0
    ]
   },
@@ -371,7 +371,7 @@
   },
   "nikkei": {
    "price": 60482.35,
-   "prev": 59765.96,
+   "prev": 59766.0,
    "spark": [
     60354.1797,
     60352.1914,
@@ -416,13 +416,14 @@
    ]
   },
   "wti": {
-   "price": 81.05,
+   "price": 80.69,
    "prev": 80.91,
    "spark": [
+    81.08,
     81.15,
     81.08,
     81.17,
-    80.84,
+    80.83,
     80.91,
     80.86,
     80.82,
@@ -451,20 +452,20 @@
     81.02,
     81.0,
     80.95,
-    81.02,
+    81.03,
     80.94,
     80.92,
     81.08,
-    81.03,
+    81.04,
     81.02,
-    81.05,
     81.05
    ]
   },
   "brent": {
-   "price": 88.23,
+   "price": 87.8,
    "prev": 87.71,
    "spark": [
+    88.21,
     88.12,
     88.03,
     88.1,
@@ -503,20 +504,20 @@
     88.29,
     88.21,
     88.16,
-    88.23,
     88.23
    ]
   },
   "gold": {
-   "price": 3675.1,
+   "price": 3677.9,
    "prev": 3734.6,
    "spark": [
-    3673.0,
+    3674.2,
+    3672.8,
     3673.0,
     3672.8999,
     3673.8999,
     3672.3,
-    3672.6001,
+    3672.5,
     3669.6001,
     3666.3999,
     3668.3,
@@ -537,7 +538,7 @@
     3671.5,
     3669.3,
     3668.3999,
-    3665.0,
+    3664.8999,
     3669.5,
     3670.5,
     3671.2,
@@ -548,22 +549,22 @@
     3672.8999,
     3673.2,
     3675.1001,
-    3675.6001,
-    3675.1001,
+    3675.7,
     3675.1001
    ]
   },
   "silver": {
-   "price": 43.105,
+   "price": 43.139,
    "prev": 43.722,
    "spark": [
+    43.035,
     43.045,
     43.09,
     43.08,
     43.09,
     43.065,
     43.065,
-    43.03,
+    43.025,
     42.955,
     42.955,
     42.99,
@@ -584,7 +585,7 @@
     42.975,
     42.935,
     42.87,
-    42.93,
+    42.94,
     42.955,
     42.975,
     42.945,
@@ -595,7 +596,6 @@
     43.095,
     43.11,
     43.14,
-    43.105,
     43.105
    ]
   },
@@ -603,9 +603,10 @@
    "price": 3.571,
    "prev": 3.607,
    "spark": [
+    3.561,
     3.556,
     3.567,
-    3.575,
+    3.574,
     3.572,
     3.577,
     3.586,
@@ -641,7 +642,6 @@
     3.576,
     3.576,
     3.572,
-    3.571,
     3.571
    ]
   },
@@ -692,7 +692,7 @@
    ]
   },
   "usdkrw": {
-   "price": 1344.02,
+   "price": 1347.0,
    "prev": 1339.86,
    "spark": [
     1342.48,
@@ -738,67 +738,95 @@
    ]
   },
   "btc": {
-   "price": 46935.19,
+   "price": 47079.3,
    "prev": 45702.73,
    "spark": [
-    45788.3594,
-    45789.0195,
-    45784.4688,
-    45743.8984,
-    45702.5703,
-    45733.0391,
-    46237.8281,
-    46139.7695,
-    46186.2109,
-    46061.3906,
-    46153.7305,
-    46215.6797,
-    46265.7305,
-    46314.7812,
-    46269.4414,
-    46262.5391,
-    46280.3086,
-    46725.8789,
-    46717.3008,
-    46997.3203,
-    47096.4805,
-    46914.1992,
-    46990.8594,
-    46975.3398,
-    46968.8281,
-    46935.1914
+    46953.2109,
+    46944.75,
+    46890.7188,
+    46903.9414,
+    46854.5,
+    46863.7617,
+    46856.2109,
+    46873.4297,
+    46855.1484,
+    46912.1406,
+    46941.0117,
+    46931.9297,
+    46982.0781,
+    46964.2383,
+    46928.1719,
+    47052.9492,
+    47090.7617,
+    47013.5781,
+    47040.5586,
+    47090.1484,
+    46939.5,
+    46921.3906,
+    46854.3008,
+    46922.5391,
+    46925.4219,
+    46984.1289,
+    47024.9219,
+    46998.1797,
+    47030.9609,
+    47026.0508,
+    47030.1211,
+    47042.3594,
+    47084.8086,
+    47107.6484,
+    47112.6484,
+    47101.3984,
+    47171.75,
+    47171.8281,
+    47087.0312,
+    47079.3008
    ]
   },
   "eth": {
-   "price": 1560.98,
+   "price": 1569.08,
    "prev": 1514.8109,
    "spark": [
-    1518.05,
-    1521.09,
-    1522.17,
-    1521.6,
-    1519.1801,
-    1520.01,
-    1556.47,
-    1541.99,
-    1542.23,
-    1539.29,
-    1542.12,
-    1541.84,
-    1544.67,
-    1544.48,
-    1545.64,
-    1545.02,
-    1548.46,
-    1555.23,
-    1552.24,
-    1562.99,
-    1566.1,
-    1561.45,
-    1564.26,
-    1560.6801,
-    1561.6,
-    1560.98
+    1556.67,
+    1556.62,
+    1555.04,
+    1556.12,
+    1555.9,
+    1555.25,
+    1556.99,
+    1556.35,
+    1551.79,
+    1554.67,
+    1555.42,
+    1554.46,
+    1558.01,
+    1556.99,
+    1557.58,
+    1565.61,
+    1566.53,
+    1565.8199,
+    1565.8101,
+    1565.9301,
+    1562.23,
+    1563.21,
+    1560.54,
+    1563.2,
+    1563.23,
+    1565.76,
+    1566.72,
+    1564.13,
+    1565.1899,
+    1564.5601,
+    1564.5601,
+    1563.88,
+    1566.41,
+    1567.26,
+    1565.54,
+    1565.33,
+    1570.3101,
+    1570.3101,
+    1568.77,
+    1569.08
    ]
   },
   "eurkrw": {
@@ -894,7 +922,7 @@
    ]
   },
   "cnykrw": {
-   "price": 200.58,
+   "price": 200.972,
    "prev": 199.749,
    "spark": [
     200.007,
@@ -986,7 +1014,7 @@
    ]
   },
   "eurusd": {
-   "price": 1.0671,
+   "price": 1.0669,
    "prev": 1.0731,
    "spark": [
     1.0687,
@@ -1033,8 +1061,9 @@
   },
   "dxy": {
    "price": 106.441,
-   "prev": 106.045,
+   "prev": 106.292,
    "spark": [
+    106.287,
     106.305,
     106.311,
     106.29,
@@ -1073,10 +1102,94 @@
     106.452,
     106.447,
     106.447,
-    106.441,
     106.441
    ]
   }
  },
- "news": []
+ "news": [
+  {
+   "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+   "source": "연합뉴스",
+   "time": "2026-12-19T09:43:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tYmZBR0VZblltT0ptT3ZzemJ2NGx0eXQ3MS1idTdCR3dmQWliYWdzRF9UUk5tNmUyT19ESkhPVTZjd3c5RXB0ZEt5TUEyMmV1bmZyRUxWSHQtem_SAWBBVV95cUxPajljb25qMTdaOEU3RGg4RzU1Q2tNSEFJUGI1cTdCRnF6eTZCaUVibEd1TW9FOEZEWmZodGZhcnpQZHlJcldka0h1cHhRZ0VSLVZPcHhwd05BTVZhNVEzT1M?oc=5"
+  },
+  {
+   "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
+   "source": "조선일보",
+   "time": "2026-12-19T12:31:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXhlc2hmWGVZaXYtaEEtMnRQcXhXX1FTd1VhNG5TWTZlQzA5WC04Mmo4ZUVEcWp5eXM4QmtZcHhlai1OS045bjh5VXZoRzl4cDdIdUk1bEEzQTJwQjZteVFPXzhqWmo0V0dBZHdEWTA5MHp6U216RVRmaHhtclh5TWJPeDFSY1p4SE40QVpR?oc=5"
+  },
+  {
+   "title": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
+   "source": "전자신문",
+   "time": "2026-12-19T14:11:28+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53Nkc5d2hzWHVURVZHUFRQVmZXWXJ2V3huZXdiSDJHc1U3UUxWS3BkRVdLVl9scUptRnJVWkJjUnk4TnZ4cl9NODlVY3JJdw?oc=5"
+  },
+  {
+   "title": "(26) 증권사가 비트코인을 보유한다면",
+   "source": "법률신문",
+   "time": "2026-12-19T05:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMDJ1ZFJFOWVsaGdQbzU0ZTFaUHlDY29Hcm04UlpnQ1hZeVdtcEtvM2pJYkc1LVNTZ2lmNVlMS1ZwdTZYbHJYZHZHQUdOUlRabFdweHZ2dE9peHF5b3hZN0o2NUhzOVBwdklpYnp30gFyQVVfeXFMT0J5Q1NPdThET1FrUFIwRWplSHFJVENnOExpUXpPVXhhWFNEUEl2VEktSFJXaWtSVDNqaHgwTWVsRHpuR2pEa0VTWVlXX3pXVjY1MGhXTHFzSlF0TnVkajBSTGdnYVZSSjNCOEtrQ25nam1R?oc=5"
+  },
+  {
+   "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+   "source": "전남일보|진일보",
+   "time": "2026-12-19T09:56:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ245bzFpOVRLZk9EZVBhcF8ySmJzZmhuT1NzWnRQT01ZMmtLc0dlbjhoU1Q3V21tTjBfWldpcFhWWGJGbWtLZF9ZR1pYUFZFaWVVa3pTdlNHWFBrdFZ0M3c5bFRwWlZZbi14NkZNYw?oc=5"
+  },
+  {
+   "title": "비트코인 4만7,000달러 웃돌아…가상자산 보관 위험 부각",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-19T14:56:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWmpwN2d2c1o3ZkZWNEtxMlBfZ01rRG1IcGFEd3ZHeU9hR2VScUdxT2ZVRS0wdFJJN2R2OXlKNEhCbjhZQVlVRUpGLUo2OGh1R3gtZVVDT3ZreE5qTTV3NUhIckFnMDkydjBHNF9nUl8yQ2s?oc=5"
+  },
+  {
+   "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+   "source": "한국경제",
+   "time": "2026-12-19T16:27:59+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5"
+  },
+  {
+   "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑",
+   "source": "뉴스핌",
+   "time": "2026-12-19T06:25:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5reGlYa05aT2t5NjZlWVVkM0hxWjBwcG9rbjlKLVVVZGQtQzFNemczVzlwbUxmaUl5a29NZ3FGU0lWTnhxbUpZX3RoVnRoZUEtR0l0YTBrdG9qYldV?oc=5"
+  },
+  {
+   "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
+   "source": "문화일보",
+   "time": "2026-12-19T08:38:54+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KRmNTcmJnMGNqYUNEU3NlX1l6eW1sRVpZLTlwWkU2Qm93YUhVc3YwNHNkQ1VmVHVlTkVzMzdvTWFPNnE5Mk9zel91dUxZVjk3?oc=5"
+  },
+  {
+   "title": "비트코인 평가손실 538조원 넘어…투자자 '투항 매도' 우려",
+   "source": "서울경제TV",
+   "time": "2026-12-19T08:29:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94SzlsNTY4eWRKQWMySDVfMlJ0VlQyaV9OVzNRbFFBc1o3YzdGb3V0WGJ6bmxCSnhyX1RoNy1VNTh4cHVZTTdlYnVENGUxNUVzZjg5Ul9tdW15ZHg0aWVJdmFTWTE?oc=5"
+  },
+  {
+   "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+   "source": "매일경제 마켓",
+   "time": "2026-12-19T06:14:37+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NeDYxbkVCTzF3TzJBN29MTGptZTFEblU2MHh4eVdKNUljU1hjcDVfSVpmVVlxRWdGZXFSeDdGWkM1Ny00a0hnZFYzZzdfMEFzd2c?oc=5"
+  },
+  {
+   "title": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.92%↑",
+   "source": "프라임경제",
+   "time": "2026-12-19T12:34:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51OXFEMEJzV25CMWg1UTJ5U0lQMEdHRjhSMUxjUjRYaUdBRDkxQzhob0lVOWNYWDJDek5zYlI2SlJyYnJEaWFrejJkRDdhdG1XeWxQT0NJa0xjUXNWOHNoSU1KbW10TWpGTUFoOQ?oc=5"
+  },
+  {
+   "title": "비트코인 급락에 평가손실 538조원…가상자산 시장 불안 확산",
+   "source": "산경투데이",
+   "time": "2026-12-19T09:40:28+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96THFNTkI0SWV6S3JfaW1jajd3U2ZqQlJ2YU1KdGZrbFBEQl8yWTRVckwxVkg1Qi15YnFsYW43V0dPbVc1YnB4QWJqSk1ISDc4UUhYcTJZakFTbHlQc3BqT3F4dENraEEtN0tPYjNZcy3SAXRBVV95cUxObGRFcjdfOW15QVkwZkdSZUM4by1Nd0VDWnkzUEttMHhIcl9xX1NEVkJfQmZpeEVfeE1GeVdENW9aNmxVN1FHd1BvYS1qeVRzMmZYR3pHQnREQzJCSFFJdGtnMDU5WEVRaW01eDd6aWppaGdhTQ?oc=5"
+  },
+  {
+   "title": "비트코인 미실현손실 538조원…4년 전 약세장의 두배",
+   "source": "연합뉴스",
+   "time": "2026-12-19T07:58:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4UlBBaF9xT1NiZ3hHWVZyZGMzZkxKNjhMNTNRUUNsOFZjbDBZRFpuV29KRkhOcXlpTXlxY093NDZ4ajNkRmFnbjBHZWZFTkdrYlVYcEtnaC03dWPSAWBBVV95cUxQeXZwa2x0STJJT2VnWWNqQUNoTUloLVNZTVZiVWdnejlKUlFjLV9PQUUtY3hKQmFqS3BMU1ZWLVUyWUtyc0RpdW1pVWhvOGljWG9wMXkwSkt1MXBUWTB5d1Q?oc=5"
+  }
+ ]
 }
