@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:50:51.815961+09:00",
+ "updated": "2026-12-27T05:31:07.766249+09:00",
  "quotes": {
   "k200": {
    "price": 803.61,
@@ -600,7 +600,7 @@
    ]
   },
   "gas": {
-   "price": 3.125,
+   "price": 3.126,
    "prev": 3.125,
    "spark": [
     3.062,
@@ -697,102 +697,101 @@
    ]
   },
   "btc": {
-   "price": 49265.1,
+   "price": 49420.01,
    "prev": 49857.883,
    "spark": [
-    49338.1719,
-    49274.5195,
-    49321.8594,
-    49342.7305,
-    49406.5703,
-    49434.8086,
-    49400.75,
-    49387.4688,
-    49354.1484,
-    49302.9297,
-    49305.5703,
-    49334.3516,
-    49380.2383,
-    49349.6719,
-    49352.6289,
-    49300.6094,
-    49289.2383,
-    49303.2383,
-    49282.8086,
-    49334.8711,
-    49389.75,
-    49384.6797,
-    49388.6602,
-    49372.9883,
-    49315.3398,
-    49317.6211,
-    49315.9219,
-    49326.1289,
-    49335.8906,
-    49340.7812,
-    49341.6484,
-    49293.3711,
-    49366.2812,
-    49330.5312,
-    49280.6992,
-    49301.1797,
-    49272.9414,
-    49279.8789,
-    49284.9414,
-    49265.1016
+    49364.8789,
+    49378.7812,
+    49373.1094,
+    49366.5586,
+    49364.7891,
+    49333.4883,
+    49329.3984,
+    49349.0586,
+    49444.4219,
+    49576.3906,
+    49525.0195,
+    49561.8398,
+    49594.2383,
+    49600.2617,
+    49578.1992,
+    49657.2891,
+    49625.2891,
+    49594.4102,
+    49596.4492,
+    49590.6602,
+    49401.0781,
+    49348.0703,
+    49433.1094,
+    49442.1484,
+    49442.0781,
+    49425.2695,
+    49429.1914,
+    49409.7812,
+    49409.8203,
+    49429.6992,
+    49477.5117,
+    49463.2305,
+    49422.3594,
+    49350.4297,
+    49348.5703,
+    49346.2617,
+    49346.6914,
+    49382.9297,
+    49407.8789,
+    49420.0117
    ]
   },
   "eth": {
-   "price": 1574.16,
+   "price": 1577.46,
    "prev": 1587.8922,
    "spark": [
-    1575.89,
-    1574.15,
-    1575.45,
-    1576.03,
-    1576.88,
-    1577.24,
-    1576.1899,
-    1575.9301,
-    1576.86,
-    1574.83,
-    1574.02,
-    1575.0699,
-    1576.72,
-    1575.84,
-    1576.53,
-    1575.35,
-    1574.9399,
-    1575.0699,
-    1575.01,
-    1577.29,
-    1579.35,
-    1577.74,
-    1577.0601,
-    1575.3101,
-    1572.4301,
-    1572.8,
-    1573.42,
-    1573.78,
-    1573.88,
-    1574.85,
-    1574.98,
-    1573.0,
-    1576.34,
-    1575.41,
-    1573.97,
-    1573.7,
-    1573.6801,
-    1574.76,
-    1574.39,
-    1574.16
+    1576.73,
+    1577.21,
+    1578.38,
+    1577.71,
+    1576.8,
+    1577.04,
+    1576.3199,
+    1576.26,
+    1577.14,
+    1579.87,
+    1584.66,
+    1582.59,
+    1583.34,
+    1583.6,
+    1583.1899,
+    1581.17,
+    1583.53,
+    1582.29,
+    1580.25,
+    1581.23,
+    1581.6,
+    1575.8199,
+    1574.4301,
+    1577.39,
+    1578.5699,
+    1579.17,
+    1578.34,
+    1578.71,
+    1578.01,
+    1577.92,
+    1579.24,
+    1580.46,
+    1579.5,
+    1578.79,
+    1575.76,
+    1575.15,
+    1575.64,
+    1575.59,
+    1576.67,
+    1577.46
    ]
   },
   "eurkrw": {
    "price": 1425.2,
    "prev": 1426.3,
    "spark": [
-    1428.8,
     1429.0,
     1429.3,
     1429.4,
@@ -831,6 +830,7 @@
     1425.2,
     1425.2,
     1425.2,
+    1425.2,
     1425.2
    ]
   },
@@ -838,7 +838,6 @@
    "price": 8.21,
    "prev": 8.208,
    "spark": [
-    8.211,
     8.21,
     8.209,
     8.209,
@@ -873,6 +872,7 @@
     8.246,
     8.248,
     8.248,
+    8.21,
     8.21,
     8.21,
     8.21,
@@ -1067,22 +1067,28 @@
  },
  "news": [
   {
+   "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+   "source": "연합뉴스",
+   "time": "2026-12-27T04:24:50+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5"
+  },
+  {
+   "title": "AI 위협에 비트코인 창시자 행보 관심…“옮기거나 현금화 가능성”",
+   "source": "KBS 뉴스",
+   "time": "2026-12-27T05:01:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QOEI5b0c3OWZDWjV6ZGwxOVZYSWs4OEEyXzdRbktaTzBHQVZjLWQ2aUZrY3BrbTJZYms1aFRuQWszS0NSY0tiWkdpazh4U1BhaGtYN25ySTNacFU?oc=5"
+  },
+  {
    "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속",
    "source": "연합뉴스TV",
    "time": "2026-12-26T18:35:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5"
   },
   {
-   "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
-   "source": "KBS 뉴스",
-   "time": "2026-12-26T10:59:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5"
-  },
-  {
-   "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
-   "source": "연합뉴스",
-   "time": "2026-12-23T06:00:05+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5"
+   "title": "비트코인(BTC) '산타 랠리'는 신화…11년 중위 수익률 0.2%, 평균은 2016·2020년이 좌우",
+   "source": "제민일보",
+   "time": "2026-12-27T04:17:20+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43bW5Uc2VMXzJQYUQyS3Q3czhlb3Z2cGxNeEY0ZlVsWnFGLWpZVFFrTWVwd2JISDA2VVh1V1c0RktsQnZCWnlQOXktZ2x1TnVVYklfalJwbm1Da3BYeTJ3QlBpdEJqZw?oc=5"
   },
   {
    "title": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
@@ -1115,40 +1121,34 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzcXVZNDNiQWgtTG83cU5XdXU0VVhBcmNmQWw5VUFVanc0U2lfaldaWmtuTW1kbE5sQWxhZWt1LWkyOTdWZERSd3hRemctaVJtUUJTN08zdTc0Qk51b00yRW1VQ3l1Y1Rvb2c?oc=5"
   },
   {
-   "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹",
-   "source": "제민일보",
-   "time": "2026-12-27T00:14:06+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5"
-  },
-  {
-   "title": "\"양자컴에 취약한 비트코인, 27%에 불과…역대 최저 수준\"",
-   "source": "블루밍비트",
-   "time": "2026-12-26T20:44:04+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTYWJaM0FpbUFMSVRCYjIzZDdaMUI5VkxvSFI3ZUNrcnNOa3h3RVpaUlBwY0JjdGVRSWloa1NPZ2U1UURnb3Mzb0R5OEtBR1hv?oc=5"
-  },
-  {
-   "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
-   "source": "매일경제",
-   "time": "2026-12-26T11:06:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85Sm9Xd19DMjlvQm5vNFdpblduMGw5ZVZyaENtWWdsTHA5a0hiazZDWjQzcnY2ektRNDBwWUtSa1U0UVREVl9LZFBQZ2lpeGpRYXc?oc=5"
-  },
-  {
-   "title": "AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼]",
-   "source": "ER 이코노믹리뷰",
-   "time": "2026-12-27T00:43:44+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UT1V2ckRrNXBYM1FvNDRwUHN0VkhzcVFDNC1pNmlfZEFIM2ZidHlnUDlXTUUzMTdpQmxTS2JBd0EwUVNGc1ZLUG9ibVhDdkViQkp6ckhOTVdtcjVydW9obkd6T29SM2tpYklCQg?oc=5"
-  },
-  {
-   "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+   "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
    "source": "연합뉴스",
-   "time": "2026-12-26T09:00:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzdWY0WnlEUElwSkR5NHZNRXU2Q3h4eF85Y2RvT2ZTT0ZONkI5VkdRTklxdnNCTkdCX05YcWYtc1R0QThlaG9lcWdVQmVTODhGVi1EcUlaQWlpNHfSAWBBVV95cUxPSWFrU2VzNVQ5ZWdFZGgxMm54Qmpod3FiZHhYWGpjN2VUWHEyR2RJZ3lKQWF3XzZya092czd4RWhoTXktNzFJSkVmMVNxSWhjbFhwQ201VFlPemEtTEtLMmU?oc=5"
+   "time": "2026-12-23T06:00:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5"
+  },
+  {
+   "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
+   "source": "KBS 뉴스",
+   "time": "2026-12-26T10:59:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5"
   },
   {
    "title": "코스피 외국인 비중 8개월 만에 최저…외국인 매도 릴레이",
    "source": "연합뉴스TV",
    "time": "2026-12-26T10:21:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NQmg1M052WFhyZGtyRkdaRGpkMGk1R3BlT0JXX3E1bTl5SlNlS1RtMFRCbERsWVBDeWRIbkpEd1U3U1V0SnMyZnJFWE52RE9EU2piRWtNaWdpNDBocjdZcWVhSDBiTkE?oc=5"
+  },
+  {
+   "title": "비트코인(BTC) 무기한 선물 펀딩비, 다시 약세 구간…주요 거래소 대부분 0.005% 미만",
+   "source": "제민일보",
+   "time": "2026-12-27T01:22:53+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQmFNandoS2tMaHVuV3VoWnN6YWp4OEI4OGltZFdVdUtmWXdlV3gwSVBDVGVpcV9VQ2hocWFKemJkVVVibWpNMFcydzV0THRieXJuVV96ZEY2cUVBRlRjME9LUF9zRFk?oc=5"
+  },
+  {
+   "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
+   "source": "한국경제",
+   "time": "2026-12-24T17:37:50+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5"
   }
  ]
 }
