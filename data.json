@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26:20.184944+09:00",
+ "updated": "2026-12-28T06:30:58.353179+09:00",
  "quotes": {
   "k200": {
    "price": 803.61,
@@ -410,95 +410,95 @@
    ]
   },
   "btc": {
-   "price": 49906.17,
+   "price": 49665.41,
    "prev": 49297.465,
    "spark": [
-    49726.8203,
-    49709.2617,
-    49739.4102,
-    49776.7695,
-    50009.9219,
-    49876.3086,
-    49923.4219,
-    49894.0195,
-    49814.6602,
-    49787.8281,
-    49784.0117,
-    49812.3789,
-    49851.6602,
-    49900.4805,
-    49928.3516,
-    49938.0898,
-    49853.4688,
-    49868.9297,
-    49904.2617,
-    49884.1211,
-    49909.8281,
-    49986.0391,
-    49930.5703,
-    49971.4492,
-    49881.2109,
-    49891.2617,
-    49818.7617,
-    49844.0312,
-    49846.8906,
-    49897.4102,
-    49854.0195,
-    49874.3789,
-    49870.7383,
-    49904.5586,
-    49898.7305,
-    49896.6602,
-    49862.5312,
-    49906.25,
-    49898.3008,
-    49906.1719
+    50276.8203,
+    50173.4492,
+    50147.75,
+    50141.1992,
+    50108.2617,
+    50132.3984,
+    50125.5508,
+    50167.9492,
+    50167.0391,
+    50130.6406,
+    50124.4102,
+    50127.0586,
+    50131.7109,
+    50212.0703,
+    50203.1719,
+    50130.0117,
+    50140.0508,
+    50144.4102,
+    50166.1914,
+    50172.5898,
+    50165.8203,
+    50026.5586,
+    50051.7812,
+    50055.3008,
+    50104.4414,
+    50125.8984,
+    50231.5,
+    50262.1719,
+    50130.4414,
+    49933.3906,
+    49857.7695,
+    49842.3008,
+    49736.1094,
+    49749.4883,
+    49756.8516,
+    49800.4883,
+    49785.1406,
+    49451.3086,
+    49678.4219,
+    49665.4102
    ]
   },
   "eth": {
-   "price": 1596.75,
+   "price": 1587.63,
    "prev": 1578.0779,
    "spark": [
-    1589.4,
-    1589.39,
-    1594.61,
-    1594.33,
-    1599.29,
-    1594.77,
-    1596.99,
-    1595.6,
-    1593.1899,
-    1593.0,
-    1592.4,
-    1593.5601,
-    1593.61,
-    1594.67,
-    1596.01,
-    1596.1801,
-    1594.5,
-    1594.38,
-    1595.9301,
-    1597.24,
-    1597.99,
-    1600.09,
-    1597.53,
-    1598.59,
-    1596.58,
-    1596.26,
-    1592.88,
-    1593.28,
-    1594.42,
-    1595.22,
-    1593.8101,
-    1594.67,
-    1594.21,
-    1594.72,
-    1595.35,
-    1594.9301,
-    1594.09,
-    1596.27,
-    1596.16,
-    1596.75
+    1608.34,
+    1605.72,
+    1605.42,
+    1605.45,
+    1604.84,
+    1605.84,
+    1604.7,
+    1606.8,
+    1606.66,
+    1607.39,
+    1608.08,
+    1607.5,
+    1607.55,
+    1608.51,
+    1609.0601,
+    1607.46,
+    1607.12,
+    1607.11,
+    1607.47,
+    1607.13,
+    1606.26,
+    1603.6,
+    1604.0601,
+    1603.87,
+    1604.8,
+    1605.35,
+    1607.98,
+    1608.25,
+    1604.61,
+    1598.3199,
+    1594.64,
+    1594.48,
+    1588.79,
+    1588.97,
+    1588.79,
+    1590.24,
+    1588.33,
+    1581.39,
+    1587.89,
+    1587.63
    ]
   },
   "eurkrw": {
@@ -686,7 +686,7 @@
    ]
   },
   "eurusd": {
-   "price": 1.0704,
+   "price": 1.0696,
    "prev": 1.07,
    "spark": [
     1.0704,
@@ -745,22 +745,28 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icUNwVmFLdS1tSXVaMWRFZ0w2ZjBHaWNrMXlYSkpUUlJ2MTQ4MFFSR1lqY2w4cUJvTFhHWG5EbC1EcmlYaGM0dmRCSVUxQQ?oc=5"
   },
   {
+   "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+   "source": "매일경제 마켓",
+   "time": "2026-12-28T06:13:33+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5"
+  },
+  {
+   "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+   "source": "동아일보",
+   "time": "2026-12-28T04:30:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VDFEenJFUDZyZktsWTFvUEpneTBjWUFkVlhiSW1ZWXByVWhyVUF1LTNORERtZ0h5ZUJuTEpzRmcwZFd6bmJObGJuZkVwRmhMa1BwTjJxN2NFU1ZmSWpDQ2dLajBmNzNZaU9GS3ZSeUtZNG1uN0HSAWZBVV95cUxOOXVkOVlmUkxVTDVMU3hOVnRiRHEzakw5Zi1WM2M2cVZleHV3aTNiY3dLTnF0Xy1oZnNfand3ZC1yX2t4VzJWdHk4SkFMeE1hQWtDbEpaNHVWa25rQ0YzMlNvc3pGUUE?oc=5"
+  },
+  {
    "title": "성탄 연휴 끝낸 코스피, 올해 마지막 3거래일 5200선 지킬까",
    "source": "전남일보|진일보",
    "time": "2026-12-28T00:15:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYnRlS2FVc3FsTTYxbDRvNENCZXZiVU1ra3NoNDl2LS1zblgtZkcwT05XQnh4RXJvemtfR3FhQVJKZFVmeDZrT3FSTzNmcHpNSEo3YUwtM3pEZTVka1k1X2Zrd1ZsekI0SHNjOWo5UQ?oc=5"
   },
   {
-   "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+   "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
    "source": "연합뉴스",
-   "time": "2026-12-27T04:24:50+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5"
-  },
-  {
-   "title": "“시장 쏠림 심한 코스피, 글쎄”…日 전문가 쓴소리",
-   "source": "매일경제 마켓",
-   "time": "2026-12-27T15:20:33+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1odW95ZHd0SU1seTJMRzRDSERhdHdSYTZVOURpTnVzVmlESWxNV3BSRXRHY0xxVlZZcnVMSXB2dS1UdTc3WVhRaDN4T21zN2ZtcGc?oc=5"
+   "time": "2026-12-23T06:00:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5"
   },
   {
    "title": "연말 반등 발판…코스피 다시 날개 펼까",
@@ -769,16 +775,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sODNnci1vYUlMdF9HSk5sMzN3dVZyTjVQNjRkclNpWDUzZ014LWRnR0ZoUzB3Q05CdGZZbzV6Qy1vMG1CeFdLanNoa1VpYTMtN211bGdacHNvTUJpUkEtbGg1U0lsYlFRTjlEb3M2RDY?oc=5"
   },
   {
-   "title": "[사진] 새해 초 환율 1200원대 진입하나",
-   "source": "중앙일보",
-   "time": "2026-12-28T00:02:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtZVp0bXFjRXFGMDBMYkNya2dtaTRYU2hQQkVzV2hPNEg2cnNnMEVxMkx3Z2RwYWhzSjFCN25KemxBaXNfTlpoZlBqYWJ3V3pJZERSYVFn?oc=5"
-  },
-  {
    "title": "반도체에 울고 웃은 개미들...외신도 주목한 ‘롤러코스피’",
    "source": "아시아투데이",
    "time": "2026-12-27T17:08:49+09:00",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWE1EbHNpVmtUZUpkM1lSV2xpYzRWWFlKTmFTZGpYLURUN2hnb0VmcDZFUWpOVkNxRUFpa3I5cWNvNnZ2NUN5Q3FuSkd4UlkyWk1LZklxdmFqUnJyTk9aOE1Ddk9UWGI3ZXFEU21B?oc=5"
+  },
+  {
+   "title": "[사진] 새해 초 환율 1200원대 진입하나",
+   "source": "중앙일보",
+   "time": "2026-12-28T00:02:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtZVp0bXFjRXFGMDBMYkNya2dtaTRYU2hQQkVzV2hPNEg2cnNnMEVxMkx3Z2RwYWhzSjFCN25KemxBaXNfTlpoZlBqYWJ3V3pJZERSYVFn?oc=5"
   },
   {
    "title": "비트코인(BTC) '산타랠리' 평균 6.4%의 착시…11년 중앙값 0.2%, 호가창도 29% 얇아졌다",
@@ -787,40 +793,34 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYjlyQWtvOGdseG52U2hxY1lacUtUT3B3N21rSVVkZ0xranJwMWd1TVBmUFliLUtfRjV5cEhFTi01WjJ3b1FrbFVzVkMzNWxmT2Y2SzdpcGI3OVMxUUN1MDBjUDJ6U1k?oc=5"
   },
   {
-   "title": "1억 수익이 9100만원 손실로…2026년 롤러코스터 탄 한국 개미의 비극",
-   "source": "주간조선",
-   "time": "2026-12-28T01:05:09+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94cWszS0N2UFktNmFoMWZoWUFOeU1SNHgzU1dBM1I5ZmpoRUVaV083MVBJR19DN0tPNVczSzdjY3NlY25BRmFPVEo0cVZMTnJRTEJoMEZZdGRHT0RxbFdEY0R4OXdUaW9KT1k4?oc=5"
-  },
-  {
-   "title": "자녀 주식계좌, 증시폭락에 하반기 개설 둔화",
-   "source": "연합뉴스TV",
-   "time": "2026-12-27T12:43:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aVVab1lLTHhCMW9EMGlHYUZVS1ViTkg5Ym9OWHZlOEFnV3lRNlA2a2U1akR6Y0JWcHliX3lhVUZMQmhrdTVJREZKMXlmRERqajRMam1VRnZvN3pEa09EYlJfZm1EVmc?oc=5"
-  },
-  {
-   "title": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
-   "source": "지디넷코리아",
-   "time": "2026-12-27T10:33:46+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6QUl6NDBQQ1I0SXViamxpN1VKVHM4ZkVIMVIydDY1QVNlUV91YXJpZ2V3MnU4MkV6cHlLajE0WkdBUWd6ZE1fS2owNzlzbWtEenFwQUN3?oc=5"
-  },
-  {
-   "title": "[이번주 환율] 1330원대로 내려온 환율…연말 네고·배당금 역송금 주목",
-   "source": "오피니언뉴스",
-   "time": "2026-12-27T19:04:57+09:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3VqRTkzRG9hQ1ZUVVVsWlp1Qkp0djhGLVBHVmFWaXczeDhWbWdjUVcwYjhGQW9HVUEyYm5wU00yYUIyTFVGOUphYk9sZzhUWFJ4bGgzWVlWck9mZEU5QXVrRnNnT1BVeEowSWdremFpZw?oc=5"
-  },
-  {
-   "title": "코스피 10년 중 7번 오른 1월…내년에도 통할까",
-   "source": "경북매일",
-   "time": "2026-12-27T06:24:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJWOW9ONXBTVG9ORVdhcVlRcEw3VFh1Vy05THVzYzNMWVV5U3BzdURmTjF3amxIZmxCNUQ3cHpiN2hLN3JpZkFIbmd6RTFKQnJtZHVVQk1pdw?oc=5"
-  },
-  {
-   "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+   "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
    "source": "한국경제",
-   "time": "2026-12-27T09:00:02+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5"
+   "time": "2026-12-24T16:33:35+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5"
+  },
+  {
+   "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
+   "source": "KBS 뉴스",
+   "time": "2026-12-26T10:59:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5"
+  },
+  {
+   "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+   "source": "매일경제 마켓",
+   "time": "2026-12-28T06:13:02+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53Tmx4WmxJRVBWRXFPQmpscUlHVUJmSnNRcHl4YjFHU2haTHYxMUZtMUdDcU9aa012LWlPeW9kejVmMENZWGRUT2cta1hIbXVQV0E?oc=5"
+  },
+  {
+   "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+   "source": "연합뉴스",
+   "time": "2026-12-27T04:24:50+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5"
+  },
+  {
+   "title": "비트코인 대기 거래 17만건 넘어…'급한 송금' 수수료는 18센트",
+   "source": "제민일보",
+   "time": "2026-12-28T05:17:59+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTHFSWXVscmplSVZENmpxQ0d1cmNXTnV6TWsyUmlWandIQkJELThHMkZWQjZxajhwS1NhalV0aEc4WXNFQjBtUVJ1czVRNDdfcFNHVUtPbkFfal9mZ0FoeDNVYXlpbmM?oc=5"
   }
  ]
 }
