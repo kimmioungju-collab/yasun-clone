@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:54:20.011057+09:00",
+ "updated": "2026-12-31T08:21:00.481753+09:00",
  "quotes": {
   "k200": {
    "price": 786.79,
@@ -186,12 +186,12 @@
    ]
   },
   "nq": {
-   "price": 27801.5,
+   "price": 27807.25,
    "prev": 28020.75,
    "spark": []
   },
   "es": {
-   "price": 7386.0,
+   "price": 7387.5,
    "prev": 7455.0,
    "spark": []
   },
@@ -334,17 +334,17 @@
    ]
   },
   "wti": {
-   "price": 77.43,
+   "price": 77.42,
    "prev": 78.93,
    "spark": []
   },
   "brent": {
-   "price": 85.44,
+   "price": 85.46,
    "prev": 87.18,
    "spark": []
   },
   "gold": {
-   "price": 3537.0,
+   "price": 3534.5,
    "prev": 3564.2,
    "spark": []
   },
@@ -354,7 +354,7 @@
    "spark": []
   },
   "gas": {
-   "price": 2.763,
+   "price": 2.762,
    "prev": 2.766,
    "spark": []
   },
@@ -405,14 +405,9 @@
    ]
   },
   "usdkrw": {
-   "price": 1334.74,
+   "price": 1334.47,
    "prev": 1331.13,
    "spark": [
-    1335.86,
-    1335.77,
-    1335.74,
-    1335.92,
-    1335.34,
     1335.46,
     1335.6,
     1335.26,
@@ -446,68 +441,68 @@
     1334.89,
     1334.77,
     1334.77,
-    1334.76,
-    1334.74
+    1334.74,
+    1334.72,
+    1334.72,
+    1334.7,
+    1334.64,
+    1334.25,
+    1334.47
    ]
   },
   "btc": {
-   "price": 49566.4,
+   "price": 49765.66,
    "prev": 48033.723,
    "spark": [
-    48336.4102,
-    48301.4297,
-    48352.3984,
-    48359.5508,
-    48349.5312,
-    48347.5703,
-    48362.8711,
-    48359.5195,
-    48348.7891,
-    48327.9414,
-    48293.4492,
+    48347.4219,
+    48358.7617,
+    48360.4883,
+    48349.6484,
+    48332.9805,
+    48305.1602,
     48245.6289,
-    48272.9805,
-    48246.4414,
-    48228.1914,
-    48245.6602,
-    48174.9883,
+    48272.5586,
+    48247.4883,
+    48229.3516,
+    48245.6719,
+    48171.2109,
     48209.3203,
     48381.1602,
     48359.5312,
     48492.9414,
-    48659.0391,
-    48913.8516,
-    48829.3086,
-    48956.8281,
-    49015.9414,
-    48783.5312,
-    48820.5898,
+    48657.3984,
+    48914.2109,
+    48841.4297,
+    48956.5898,
+    49020.4609,
+    48789.75,
+    48816.0781,
     48926.5195,
-    49092.6719,
-    49698.8789,
-    49640.5781,
-    49688.3594,
-    49526.9297,
-    49599.0898,
-    49802.2305,
-    49759.8281,
-    49689.2383,
-    49567.5703,
-    49566.3984
+    49090.4883,
+    49711.2188,
+    49634.6602,
+    49688.5195,
+    49531.5,
+    49598.8516,
+    49779.0117,
+    49759.25,
+    49688.5391,
+    49565.8789,
+    49595.0391,
+    49722.7695,
+    49714.0195,
+    49758.9688,
+    49742.7695,
+    49765.6602
    ]
   },
   "eth": {
-   "price": 1578.75,
+   "price": 1583.28,
    "prev": 1536.2722,
    "spark": [
-    1557.99,
-    1557.41,
-    1558.65,
-    1559.16,
-    1559.05,
     1559.59,
-    1560.04,
-    1563.62,
+    1560.2,
+    1563.88,
     1563.4,
     1561.9301,
     1561.65,
@@ -516,7 +511,7 @@
     1557.17,
     1557.51,
     1556.3,
-    1554.53,
+    1554.5,
     1555.99,
     1558.89,
     1557.95,
@@ -527,31 +522,30 @@
     1573.62,
     1574.27,
     1568.3101,
-    1567.5,
+    1567.41,
     1569.6899,
-    1573.16,
-    1590.02,
-    1587.9301,
-    1584.59,
-    1583.91,
-    1584.59,
-    1587.7,
+    1572.97,
+    1590.1801,
+    1587.77,
+    1584.75,
+    1583.9399,
+    1584.61,
+    1587.4301,
     1584.38,
-    1582.87,
-    1578.86,
-    1578.75
+    1583.14,
+    1578.77,
+    1578.58,
+    1582.52,
+    1580.38,
+    1581.5601,
+    1582.88,
+    1583.28
    ]
   },
   "eurkrw": {
-   "price": 1414.2,
+   "price": 1413.4,
    "prev": 1413.5,
    "spark": [
-    1414.5,
-    1414.6,
-    1415.4,
-    1415.1,
-    1414.8,
-    1414.9,
     1415.1,
     1415.3,
     1415.0,
@@ -585,19 +579,19 @@
     1414.3,
     1414.3,
     1414.3,
-    1414.2
+    1414.2,
+    1413.9,
+    1413.8,
+    1413.7,
+    1413.7,
+    1413.6,
+    1413.4
    ]
   },
   "jpykrw": {
-   "price": 8.197,
+   "price": 8.195,
    "prev": 8.157,
    "spark": [
-    8.201,
-    8.204,
-    8.207,
-    8.204,
-    8.203,
-    8.204,
     8.204,
     8.206,
     8.206,
@@ -631,14 +625,19 @@
     8.198,
     8.199,
     8.198,
-    8.197
+    8.197,
+    8.196,
+    8.196,
+    8.196,
+    8.196,
+    8.196,
+    8.195
    ]
   },
   "cnykrw": {
    "price": 200.268,
    "prev": 199.463,
    "spark": [
-    200.414,
     200.343,
     200.409,
     200.348,
@@ -677,18 +676,14 @@
     200.418,
     200.356,
     200.278,
+    200.268,
     200.268
    ]
   },
   "usdjpy": {
-   "price": 162.351,
+   "price": 162.378,
    "prev": 162.684,
    "spark": [
-    162.306,
-    162.345,
-    162.397,
-    162.396,
-    162.379,
     162.311,
     162.317,
     162.329,
@@ -722,19 +717,19 @@
     162.354,
     162.36,
     162.322,
-    162.351,
-    162.351
+    162.345,
+    162.393,
+    162.389,
+    162.4,
+    162.396,
+    162.378,
+    162.378
    ]
   },
   "eurusd": {
-   "price": 1.0603,
+   "price": 1.06,
    "prev": 1.063,
    "spark": [
-    1.0604,
-    1.0603,
-    1.0601,
-    1.0599,
-    1.0602,
     1.0604,
     1.0602,
     1.0602,
@@ -768,18 +763,19 @@
     1.0603,
     1.0602,
     1.0603,
-    1.0602,
-    1.0603
+    1.0603,
+    1.0599,
+    1.0601,
+    1.0601,
+    1.0601,
+    1.06,
+    1.06
    ]
   },
   "dxy": {
-   "price": 106.956,
+   "price": 106.981,
    "prev": 106.806,
    "spark": [
-    106.938,
-    106.937,
-    106.943,
-    106.962,
     106.986,
     107.0,
     106.967,
@@ -814,8 +810,12 @@
     106.95,
     106.952,
     106.955,
-    106.956,
-    106.956
+    106.957,
+    106.957,
+    106.962,
+    106.979,
+    106.983,
+    106.981
    ]
   }
  },
@@ -825,6 +825,12 @@
    "source": "MBC 뉴스",
    "time": "2026-12-30T16:22:39+09:00",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eWt5QndNZURha2dVRl9zRVVlUzJDVHRmV3R2cmRFa3VlTnlKazZDSXJneFdfSzl0Y1hGb1BmQjFEeHA4NzV2b2QtUElUS1FZMHdaTW9oWEhObEFKOXlPeUJNNVBIVmN3UXIzUGkxRWs0SE1zU3fSAXZBVV95cUxOVzh5LThod24wTG5UMWw5Nkt1Z2MzcjhXTjNDa1RtQ2xhdDJNS25xdDhBMVRkMXg5UVl4M2VqRHhHS2h0SHRLMk5ZUGp6bVc3ckhQdUFwOFdjVGdMQ2NHa3RONEtyb3pWNG9wZ2wwTHRzQWtSVDB3?oc=5"
+  },
+  {
+   "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
+   "source": "경북매일",
+   "time": "2026-12-31T07:39:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5"
   },
   {
    "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준",
@@ -857,22 +863,16 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1MzWE1jUjV4dFFVTUExQUNLc093djU4b0s5dGk1OTgzNFQ1SFVsNG9kUm5JbUxnTWU0bjlJejU4SW1Ec2JzTjJxSlFFN2I2V2xyYnZkZ2x5TENPck1aZHVWeFJjTEZfZUF2RlVTWC1LbmVYTzFhdDE2ZEU2Z2liTTFNRQ?oc=5"
   },
   {
+   "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
+   "source": "매일경제 마켓",
+   "time": "2026-12-31T07:30:34+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41by1YemtoeVcySmVtNjhiNGN6MXZIZGtfSnpOMUhBWWZDdEN6OWNzZXZmT1EzTjBGdzhSU0QwUEJNS2xBaFVNaU1nbE1uRnpHX1E?oc=5"
+  },
+  {
    "title": "농협은 ‘환율’을 보고, 회사는 ‘장부’를 본다",
    "source": "영농자재신문",
    "time": "2026-12-31T07:25:56+09:00",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TQkRucXF5RHRpREhpUGdUTVBSbkVqM1Q5ejN2NmhIR1ZCUFg2b2lqLWZBUzdqVEZzX1otTE94ZXlvNTZFMlc4OUlRUVVYWVB6bVgtUWJVOC1GdHg1?oc=5"
-  },
-  {
-   "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로",
-   "source": "매일경제 마켓",
-   "time": "2026-12-31T06:31:27+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JLUJRTmVkVl9JcEgwS2t4ODhERDJDVzV4LWR4LUxTOUgyUkhoMEVpZVdxdUlvdkQwdUZ1M3BLX0gyUWlJWUpsUkMzY2l3cmJzRXc?oc=5"
-  },
-  {
-   "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
-   "source": "경북매일",
-   "time": "2026-12-31T07:39:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5"
   },
   {
    "title": "코스피 올해 22.9% 상승·코스닥 15.8% 하락…증시 양극화",
@@ -893,16 +893,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcTBkNTFnTEZPMGZLNm1HeTBrY081clVPOGIwTk94dS1abWE0dDlBbnNRa1hEWFR0NnROZEpYd2VkNUx6Q2FMMVhaaEdscnNlTWUzWGVCZ0tnQThwLXh4VUswR3pVb2s?oc=5"
   },
   {
-   "title": "뉴욕증시, 연준 의사록 공개 앞두고 혼조 출발… 나스닥 0.2% 상승",
-   "source": "Chosunbiz",
-   "time": "2026-12-30T23:59:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2ZPek13YnVLVjE1MGNkY0J5TmpfeUVvZU42S1pUWDB3d1RJSXZwQnNRby1vS05wa1QxS1RYNXBiS0RZZko3WHY1Tlo3VG9DQWI3cXFJNUJ2TW81QjBFWEktazF5NUFENnlmZDFhS0xkSFZnb0FtYzctemRDMmVMY2hGZnhEQXBDUk1FNWx6dGZlQVRTZ0tzV3dhM3NUQdIBsgFBVV95cUxNVmVCOWMtMlM4cVJQZmJkcmFHTkJTV3g1NGhmdU5FTnVKWG5KYXdhejJyek8xVHlLSzRaWGRmSzMySVNOSzdMbnlRTGZ4dk5tdTcxRnVtWHRiSVZ3LW9FMHdpWW9pUHRVeHlUeFlWTkQ3WUdmRmJfUEJaUEdtTmQxVFQ3NjBHRzIwQm9meGNKYmg4T1hYNWdFUTFoSS1MWXNyRUNzakphM3JoUTc5Sm1iN2Z3?oc=5"
+   "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로",
+   "source": "매일경제 마켓",
+   "time": "2026-12-31T06:31:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JLUJRTmVkVl9JcEgwS2t4ODhERDJDVzV4LWR4LUxTOUgyUkhoMEVpZVdxdUlvdkQwdUZ1M3BLX0gyUWlJWUpsUkMzY2l3cmJzRXc?oc=5"
   },
   {
-   "title": "'9천' 찍었던 코스피, 5,177로 피날레…연간 상승률 22.9%(종합)",
-   "source": "연합뉴스",
-   "time": "2026-12-30T16:07:09+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRDBkeW1CY3VTNDJOcUVKT0JkSHVyTHpDVFFudkFwQXRnRzdNY2h3YUVrRWZkcWl6NHZDNzVjM1lnbTdwZTFyVFJOaDFqckFnSl96aGh5WUp1SFnSAWBBVV95cUxQZEdXMkl2NDJMNURITFEzZVlYbU1EUXh1YjdsZjd0T3VwWlFXZTF3Z213QklnbmZ2STk3dV9wajd6c1NCRG5MdEpXTWNVc0d5U21WZlV2bEE2OU56SVFETGE?oc=5"
+   "title": "KB證, 1월 코스피 4800~6500 전망…“외국인 복귀, 첫 10거래일이 중요”",
+   "source": "Chosunbiz",
+   "time": "2026-12-31T07:30:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnVCUkpXRlhYMld0TC1Vc1pTX2FRTHZMLTlaWUFIaGFsTHpFX2ZfZGR4X0hVc2tVdUwyamtQdk9RUVRlQVlSck1uVTliMnl6SmRHa3dmSmlkVnMwMUMyRk1mdjlYYWxaUGd3TnJDQXF6anZvT1RlQ3QwVDNvX0NMOXVITVNWRGR60gGcAUFVX3lxTE45cTloMEhxYVAyeDFFQmg4OUU3ZnZQRjd0R3R3M1ZpRWptblVYeHdrVlhlcDNuSDlUVzZKcEtIb2tHRDdjN2k1cmxlS2toZW1mQ3VCQWJ6QmM2YXM5QlkxZDNYTWl1S1FDa1k5M3plZXM0ZXdhSTFyR1BxV3IxYXRIWUh6aEZiTGZsQ1hlNVM4OU9HbWlEanVlY2t3cQ?oc=5"
   }
  ]
 }
