@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:29:02.720089+09:00",
+ "updated": "2027-01-02T06:46:52.652624+09:00",
  "quotes": {
   "k200": {
    "price": 786.79,
@@ -385,95 +385,95 @@
    ]
   },
   "btc": {
-   "price": 48888.1,
+   "price": 47608.69,
    "prev": 49322.438,
    "spark": [
-    49383.5195,
-    49370.6289,
-    49349.7109,
-    49379.3711,
-    49380.2891,
-    49388.9219,
-    49244.4688,
-    49271.4609,
-    49320.6797,
-    49364.1992,
-    49455.1602,
-    49460.2109,
-    49471.9883,
-    49461.5508,
-    49439.2188,
-    49492.1484,
-    49498.8203,
-    49501.6016,
-    49498.6719,
-    49491.6719,
-    49471.5195,
-    49432.5898,
-    49344.8203,
-    49337.5195,
-    49322.2305,
-    49256.7188,
-    49101.3789,
-    48753.0898,
-    48795.3594,
-    48894.8203,
-    48815.4609,
-    48865.3906,
-    48894.5508,
-    48999.8906,
-    48998.8398,
-    48961.9414,
-    49047.0195,
-    49015.2617,
-    48950.8086,
-    48888.1016
+    49012.0117,
+    48996.9883,
+    49008.6289,
+    48976.3281,
+    48952.4297,
+    48913.2305,
+    48946.8281,
+    48947.7891,
+    48987.5586,
+    49039.5586,
+    49049.0781,
+    49096.8594,
+    49089.7695,
+    49078.1016,
+    49065.1094,
+    49012.5391,
+    49025.8086,
+    49053.8281,
+    49035.7695,
+    49004.9219,
+    48998.9609,
+    48891.9297,
+    48842.3906,
+    48849.2109,
+    48864.4805,
+    48865.3398,
+    48876.9297,
+    48657.5898,
+    48801.3281,
+    48739.9297,
+    48314.4609,
+    48384.9414,
+    47906.0781,
+    47780.3594,
+    47864.5312,
+    48014.2891,
+    47735.25,
+    47610.4219,
+    47617.2383,
+    47608.6914
    ]
   },
   "eth": {
-   "price": 1611.1,
+   "price": 1564.29,
    "prev": 1597.6152,
    "spark": [
-    1611.9301,
-    1611.97,
-    1612.17,
-    1613.4399,
-    1614.6801,
-    1615.2,
-    1609.62,
-    1612.05,
-    1613.55,
-    1614.96,
-    1617.89,
-    1617.1801,
-    1619.35,
-    1622.77,
-    1621.75,
-    1623.26,
-    1622.04,
-    1622.5601,
-    1621.73,
-    1619.99,
-    1619.85,
-    1618.24,
-    1615.88,
-    1616.0,
-    1616.49,
-    1614.74,
-    1611.2,
-    1600.4301,
-    1603.11,
-    1607.35,
-    1604.74,
-    1604.76,
-    1605.41,
-    1610.72,
-    1612.38,
-    1611.89,
-    1614.67,
-    1615.29,
-    1613.16,
-    1611.1
+    1614.21,
+    1614.01,
+    1613.86,
+    1613.38,
+    1612.2,
+    1611.1801,
+    1610.96,
+    1609.28,
+    1610.13,
+    1611.55,
+    1610.12,
+    1611.77,
+    1612.59,
+    1612.6801,
+    1610.76,
+    1608.02,
+    1609.1899,
+    1610.26,
+    1610.15,
+    1609.41,
+    1608.4301,
+    1605.62,
+    1604.15,
+    1605.0,
+    1604.7,
+    1605.5699,
+    1605.88,
+    1599.86,
+    1603.4399,
+    1600.96,
+    1585.6801,
+    1586.27,
+    1568.47,
+    1564.4,
+    1568.6801,
+    1573.5,
+    1567.46,
+    1565.4,
+    1564.6899,
+    1564.29
    ]
   },
   "eurkrw": {
@@ -707,22 +707,10 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eWt5QndNZURha2dVRl9zRVVlUzJDVHRmV3R2cmRFa3VlTnlKazZDSXJneFdfSzl0Y1hGb1BmQjFEeHA4NzV2b2QtUElUS1FZMHdaTW9oWEhObEFKOXlPeUJNNVBIVmN3UXIzUGkxRWs0SE1zU3fSAXZBVV95cUxOVzh5LThod24wTG5UMWw5Nkt1Z2MzcjhXTjNDa1RtQ2xhdDJNS25xdDhBMVRkMXg5UVl4M2VqRHhHS2h0SHRLMk5ZUGp6bVc3ckhQdUFwOFdjVGdMQ2NHa3RONEtyb3pWNG9wZ2wwTHRzQWtSVDB3?oc=5"
   },
   {
-   "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
-   "source": "연합뉴스TV",
-   "time": "2027-01-01T19:47:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN2JUVlFidU8yZGRXcER5U09HYzNReHlxblFOaVUxWDkycHZDOFAyNUpHRGdnRHRqVWxyVmd5ejA1WlVvUmxrME45RG1uUGJQQ3dXUS1oSEdMZ2NqdElCYXJSMFhWaE0?oc=5"
-  },
-  {
-   "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
-   "source": "연합뉴스",
-   "time": "2027-01-01T06:10:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZ1NlWkZkaFYxcW9iZ1NHWXF2ZzZJblQwUGpuM2hfR1E5SUU5NGVGU2FkdXRCWFZXdlNCUGhwVTVnckd0MldIYXU5Q0lTMG9mUFdjX2lIYzBVZTA?oc=5"
-  },
-  {
-   "title": "[표] 외국환율고시표",
-   "source": "매일경제 마켓",
-   "time": "2027-01-01T17:15:28+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtdDNpNHA1R1FKNjFpUVAtb3NnTE4wS0NKLXBnbEdJNEdKcHJTbWpKWktwWkplWE9Tdy03RWxVRzNCMkNCdGVBd1ZMOTMxcUw0N0E?oc=5"
+   "title": "비트코인, 2년 연속 하락은 처음…올해 6만~10만달러 전망 엇갈려",
+   "source": "JTBC",
+   "time": "2027-01-01T12:17:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BbTR1X2NXX216dHNuT29XZUxsbk15Y25aTnd0UnhVRDdMb3VxTmhWaUVHS1NHVzJNMkFwUmpnY2lpS09uWWx3cE9SNW1ySE05cHhTWQ?oc=5"
   },
   {
    "title": "전 세계 정부 비트코인 보유량, 45만개 돌파…지난해 1만743개↑",
@@ -731,16 +719,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MSXdVaU9faTR5UllGa0JGWWdUZjJ4ZWZQemR2NE9MRWZOdjE0N01ZOXVkcjZxU1lqZHprLXpDMU5hNVNyeVJCT0pSNW9DRWo3?oc=5"
   },
   {
-   "title": "2027년 코스피, 4000까지 밀리나 vs 9000 회복하나…‘극과 극’ 갈린 증권가 전망",
-   "source": "경향신문",
-   "time": "2027-01-01T11:16:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZaTV1YndudW1TS1BRZjFteGVYbVU5UzRMUi1BbG1EWHdVMTZrNGZzUHIxWldFZjlOTERMWk1MNXVZdmRQSXkwakxtNDQ3NERlYmkzTzFwQ2Q0d9IBX0FVX3lxTE52R0YyYVpuSjRVY1lJUHVGSEJuSnQ3d090ZkhhTU1CaHFUOW9TREpGOG4ySWM3d2pkR29zclAtLWVldHBCMDhOS2NqeFNYSERQOTdHejh2ZlV0a0dqaHBn?oc=5"
+   "title": "새해 세계 경제도 ’트럼프 변수’…유가·증시 출렁",
+   "source": "연합뉴스TV",
+   "time": "2027-01-01T13:37:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WWjNDaDdCNG1iSzdRWEZRY25ZaVZCemM2S19CWDBGVlpsUUh5QU56aTVrXzNwcEp4bWhUMnBva1F5a1pOdzQwOGRQaVUzWm9nUGE3b2tjX2pIczRYUUg3TEtpbFlMaTA?oc=5"
   },
   {
-   "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
-   "source": "더구루",
-   "time": "2027-01-02T00:00:51+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5"
+   "title": "작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까",
+   "source": "연합뉴스",
+   "time": "2027-01-01T07:33:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Eck5NZkM4ckUyaHZPWkxxQnd3ZGduaVpNc1M1aWlGQklhSmJ4QXNlUnduU1NNWnl4X0hndWlJc1RUWEZxbHdqN3NQYS16X2I3Vjh2Rk1QOTc5Y3PSAWBBVV95cUxNVC1uTExkRlFrYW1GUUFqRnQ3djJvYWFqdm55Z1ZzUXlncDhaaTB4QWxFc3UwU2F5NWVob1FhU3RFams2MHlYampNVWtqRGlnUUUycjhkSHN6UHAxcXAwc0Q?oc=5"
   },
   {
    "title": "개미들 천불나게 하는 통계... 올해 코스피 상승률 22.9%로 주요 20國 중 1위",
@@ -749,40 +737,52 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSC14ZmhLeHNmOWZ4dnpla2t0THNDd21aWEtlRzhaTW1CY3l4VDhoWU92cFZxVzBuSVBsUEZOdWhwWFJsRDM5VGxfclRORm9HZE5nY01RcVVKS0tkX2phYnlKc0lZZkk0MHhtVkFMSldEcUo0emRSeWFTODRPWVVweQ?oc=5"
   },
   {
-   "title": "[2026년 금융시장 결산] 코스피 1년간 22.87% 올랐는데…고점 투자자는 43% 손실",
-   "source": "기호일보",
-   "time": "2027-01-01T12:15:05+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wYTE5U21vZ2NjU0NBZFVBT2I5R2FXcC1PNDh2MTRiSVlwY1lDVTg3OXhGRGZNdkpFdXgzb2c4RzZjYTBWdTBsYlJza1hPV0tjdFBxR3p1VHNOZEpjclBvclUyeE9vTW1TTHhBZm9xSQ?oc=5"
+   "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI'",
+   "source": "YTN",
+   "time": "2027-01-02T05:26:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQi1qOVgxb2FTTmxrR21ZRVBjXzU2Nm5jcEg5Y2pwQ28tYldqemo3X3NVSzVIZS1mODEzM0d0RUZPTDZ4bFY4RTlSNVlIdmJBNEhTRG1QNDJuck9sN0dtLVNhU2tzUUUxVTh5VGtHMA?oc=5"
   },
   {
-   "title": "‘반토막’ 위기 비트코인…새해 반등 열쇠는 금리·AI",
-   "source": "부산일보",
-   "time": "2027-01-01T14:42:09+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56Z1B6dUNBQmx4ZWNNWEh1V0RYeE1fNzZCTFI4MTFhbFJJSmFHcE53S0pzcnpweHlvTldXRG4zREEtNnhFUG52b0h5VVU2U05CdnlzMG1wZjlmNm8waEZ4bl8wY1VfMkQ5LW5fQ2h2UlRHNXZm?oc=5"
+   "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
+   "source": "더구루",
+   "time": "2027-01-02T00:00:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5"
   },
   {
-   "title": "4000피까지 떨어졌던 코스피… 조선일보·한겨레, 정부 비판",
-   "source": "미디어오늘",
-   "time": "2027-01-01T13:10:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HLU1fcWktaUFjUV9CSnI4ZXZQNGhCZy1iOHRVakRfcllWRV9yeDloMkkxUjBTeVh1djNUR3BGNHZ1VkhWUEU1VkNNYXJoVHg4LVp3OGUtMm9lNlhaczB2UUdXR1dScTZ5OEdCX2c5M1U?oc=5"
-  },
-  {
-   "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓",
-   "source": "연합뉴스",
-   "time": "2027-01-01T06:15:52+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JWa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5"
-  },
-  {
-   "title": "새해 세계 경제도 ’트럼프 변수’…유가·증시 출렁",
-   "source": "연합뉴스TV",
-   "time": "2027-01-01T13:37:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WWjNDaDdCNG1iSzdRWEZRY25ZaVZCemM2S19CWDBGVlpsUUh5QU56aTVrXzNwcEp4bWhUMnBva1F5a1pOdzQwOGRQaVUzWm9nUGE3b2tjX2pIczRYUUg3TEtpbFlMaTA?oc=5"
-  },
-  {
-   "title": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니",
+   "title": "[표] 외국환율고시표",
    "source": "매일경제 마켓",
-   "time": "2027-01-01T08:48:30+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVFZ5VjFnUEMxUjJWajBTU0t2cmVUVU1qWTZUQVU1VmRMSnZhcHprWkFwNDBaeks3bl91UUQxMFMzMFdJU2dDS0phdHM3b09FTEE?oc=5"
+   "time": "2027-01-01T17:15:28+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtdDNpNHA1R1FKNjFpUVAtb3NnTE4wS0NKLXBnbEdJNEdKcHJTbWpKWktwWkplWE9Tdy03RWxVRzNCMkNCdGVBd1ZMOTMxcUw0N0E?oc=5"
+  },
+  {
+   "title": "코스피, 2.05% 내려 5,139로 마감…원·달러 환율 1.7원 올라 1,335.8원",
+   "source": "KBS 뉴스",
+   "time": "2026-12-28T16:40:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nT2JUcnRac1ZhbTRKMEI3M2F5MGF6R0ZvNDBNc3ZZR01ZMVMwUjlCX3NvVG42UXdRQmR3NjN2T005eTJXVm41d2JTMkZ2blFsYUQwdmV5em9zMWc?oc=5"
+  },
+  {
+   "title": "2027년 코스피, 4000까지 밀리나 vs 9000 회복하나…‘극과 극’ 갈린 증권가 전망",
+   "source": "경향신문",
+   "time": "2027-01-01T11:16:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZaTV1YndudW1TS1BRZjFteGVYbVU5UzRMUi1BbG1EWHdVMTZrNGZzUHIxWldFZjlOTERMWk1MNXVZdmRQSXkwakxtNDQ3NERlYmkzTzFwQ2Q0d9IBX0FVX3lxTE52R0YyYVpuSjRVY1lJUHVGSEJuSnQ3d090ZkhhTU1CaHFUOW9TREpGOG4ySWM3d2pkR29zclAtLWVldHBCMDhOS2NqeFNYSERQOTdHejh2ZlV0a0dqaHBn?oc=5"
+  },
+  {
+   "title": "'9천' 찍었던 코스피, 5,177로 피날레…연간 상승률 22.9%(종합)",
+   "source": "연합뉴스",
+   "time": "2026-12-30T16:07:09+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRDBkeW1CY3VTNDJOcUVKT0JkSHVyTHpDVFFudkFwQXRnRzdNY2h3YUVrRWZkcWl6NHZDNzVjM1lnbTdwZTFyVFJOaDFqckFnSl96aGh5WUp1SFnSAWBBVV95cUxQZEdXMkl2NDJMNURITFEzZVlYbU1EUXh1YjdsZjd0T3VwWlFXZTF3Z213QklnbmZ2STk3dV9wajd6c1NCRG5MdEpXTWNVc0d5U21WZlV2bEE2OU56SVFETGE?oc=5"
+  },
+  {
+   "title": "비트코인, 4만9000달러 하회",
+   "source": "블루밍비트",
+   "time": "2027-01-01T23:34:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5"
+  },
+  {
+   "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+   "source": "연합뉴스",
+   "time": "2027-01-01T06:10:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZ1NlWkZkaFYxcW9iZ1NHWXF2ZzZJblQwUGpuM2hfR1E5SUU5NGVGU2FkdXRCWFZXdlNCUGhwVTVnckd0MldIYXU5Q0lTMG9mUFdjX2lIYzBVZTA?oc=5"
   }
  ]
 }
